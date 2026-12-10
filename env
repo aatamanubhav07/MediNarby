@@ -1,0 +1,4 @@
+# MediNearby local settings — NEVER commit this file to GitHub.
+# Paste your real Groq API key after the = sign, then save.
+# (Get it from the Groq console: console.groq.com/keys)
+GROQ_API_KEY=paste-your-groq-key-here

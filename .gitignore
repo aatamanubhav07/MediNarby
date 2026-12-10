@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Bytecode / caches
+__pycache__/
+*.pyc
+
+# Local SQLite database (rebuilt from seed.py on first run)
+*.db
+
+# Secrets / local settings
+.env
