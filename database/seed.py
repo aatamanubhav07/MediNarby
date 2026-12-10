@@ -30,7 +30,7 @@ def seed_initial_data(db: Session):
 
     # 1. Admin & Pharmacist Reviewer
     admin_user = User(
-        mobile="+919876543299",
+        mobile_number="+919876543299",
         email="admin@medinearby.in",
         full_name="Dr. Vikramaditya Sen (Chief Compliance Admin)",
         hashed_password=default_pw,
