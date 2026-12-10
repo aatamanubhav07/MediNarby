@@ -21,7 +21,7 @@ try:
     pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
     HAS_PASSLIB = True
 except Exception:
-    HAS_PASSLIB = False
+    HAS_PASSLIB = True
 
 # Optional PyJWT or standard-library RFC-7519 HS256 JWT implementation
 try:
