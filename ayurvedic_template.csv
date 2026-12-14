@@ -1,0 +1,3 @@
+sku,name,brand,manufacturer,composition,dosage_form,pack_size,price_paise,price_type,category,schedule,prescription_required,blocked,blocked_reason,source_note,barcodes
+EXAMPLE-AYU-001,EXAMPLE Amla Juice (delete this row),Example,,Amla:as per label,juice,500 ml,19900,verified,Ayurvedic,ayurvedic,false,false,,EXAMPLE ONLY - not a real product or claim. Verify AYUSH licence and label first.,
+EXAMPLE-AYU-002,EXAMPLE Aloe Vera Juice (delete this row),Example,,Aloe Vera:as per label,juice,500 ml,17900,verified,Ayurvedic,ayurvedic,false,false,,EXAMPLE ONLY - prices are paise (17900 = Rs. 179). Barcode only from the real pack.,
