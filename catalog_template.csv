@@ -1,0 +1,3 @@
+sku,name,brand,manufacturer,composition,dosage_form,pack_size,price_paise,price_type,category,schedule,prescription_required,blocked,blocked_reason,source_note,barcodes
+EXAMPLE-001,Example Paracetamol 500,Example,Example Labs,Paracetamol:500 mg,tablet,15 tablets,2000,verified,Pain & fever,none/OTC,false,false,,Delete this example row. Prices are paise (2000 = Rs. 20).,
+EXAMPLE-002,Example Combination,Example,Example Labs,Ibuprofen:400 mg; Paracetamol:325 mg,tablet,10 tablets,5000,verified,Pain & fever,H,true,false,,Combinations separate salts with a semicolon.,
