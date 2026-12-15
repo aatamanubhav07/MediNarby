@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}MediNearby - Log in{% endblock %}
+{% block content %}
+{# The whole of what a visitor is sent: no catalog, no app markup. #}
+<section class="auth-wrap">
+  <div class="auth-hero">
+    <p class="hero-eyebrow"><span class="pulse-dot"></span> Your neighbourhood chemist, online</p>
+    <h1>Medicines at your door,<br><em>in about 40 minutes.</em></h1>
+    <p class="hero-sub">Log in to order from linked pharmacies near you in Rohtak.
+      Your first order gets FREE delivery.</p>
+    <div class="hero-points">
+      <span><b>40 min</b> delivery</span><span><b>FREE</b> first order</span><span><b>Pharmacist</b> checked</span>
+    </div>
+  </div>
+
+  <div class="card auth-card" id="customer-auth" data-next="{{ next_path }}">
+    <img class="login-logo" src="{{ url_for('static', filename='icons/logo-horizontal.png') }}" alt="MediNearby">
+    <div class="auth-tabs" role="tablist">
+      <button type="button" id="tab-login" class="active">Log in</button>
+      <button type="button" id="tab-signup">Create account</button>
+    </div>
+
+    <form id="customer-login-form" novalidate>
+      <label>Mobile number
+        <input name="mobile" required inputmode="tel" autocomplete="tel" placeholder="98XXXXXXXX"></label>
+      <label>Password
+        <input name="password" type="password" required autocomplete="current-password"></label>
+      <p id="login-error" class="error" role="alert" hidden></p>
+      <button class="btn btn-primary btn-block" type="submit">Log in</button>
+      <p class="muted small">New to MediNearby? Create an account - it takes a minute.</p>
+    </form>
+
+    <form id="customer-signup-form" novalidate hidden>
+      <label>Full name
+        <input name="name" required autocomplete="name" maxlength="80"></label>
+      <label>Mobile number
+        <input name="mobile" required inputmode="tel" autocomplete="tel" placeholder="98XXXXXXXX"></label>
+      <label>Choose a password (at least 8 characters)
+        <input name="password" type="password" required minlength="8" autocomplete="new-password"></label>
+      <p id="signup-error" class="error" role="alert" hidden></p>
+      <button class="btn btn-primary btn-block" type="submit">Create my account</button>
+      <p class="muted small">Your orders, delivery offers and live tracking stay
+        with this account. Forgot your password later? Contact MediNearby and
+        we will reset it for you.</p>
+    </form>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/login.js') }}?v=11"></script>{% endblock %}
