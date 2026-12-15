@@ -30,7 +30,8 @@ from .orders import (ACTIVE_RIDER_STATUSES, RIDER_ACTIONS, NoPharmaciesError,
                      pharmacist_decision, quote,
                      serialize_order, transition, valid_coordinates)
 from .utils import error_response, iso, token_hash, utcnow
-from .verification import (VerificationError, customer_decision,
+from .verification import (VerificationError,
+                           apply_verification_timeouts, customer_decision,
                            pharmacy_confirm, submit_verification,
                            verification_state)
 
@@ -51,6 +52,7 @@ def _lazy_timeouts():
         # transition itself, never a push on every read.
         for order_id in apply_timeouts(get_db(), cfg()):
             push.notify_customer(get_db(), cfg(), order_id)
+        apply_verification_timeouts(get_db())  # 3-min customer clock
 
 
 # ---------------------------------------------------------------- pages
@@ -85,6 +87,17 @@ def customer_page():
     if blocked is not None:
         return blocked
     return render_template("customer.html", user=auth.current_user())
+
+
+@bp.get("/product/<int:product_id>")
+def product_page(product_id):
+    # Same customer wall as the shop: a guest gets only the login screen
+    # (and returns here after logging in), staff go back to their own app.
+    blocked = _wall("customer", f"/product/{product_id}")
+    if blocked is not None:
+        return blocked
+    return render_template("product.html", user=auth.current_user(),
+                           product_id=product_id)
 
 
 @bp.get("/orders")
@@ -215,6 +228,29 @@ def products():
                    limit=limit, offset=offset, categories=categories)
 
 
+@bp.get("/api/products/<int:product_id>")
+@auth.require_role("customer")
+def product_detail(product_id):
+    """One catalog item for its dedicated page, with exact same-salt
+    options. Blocked items are described as not available and offered no
+    alternatives; non-drug/Ayurvedic items have no salt to match on
+    (catalog.alternatives already returns none for them). No stock or
+    availability exists here -- the first linked pharmacy to accept an
+    order confirms it has the item."""
+    db = get_db()
+    product = db.execute("SELECT * FROM products WHERE id = ? AND active = 1",
+                         (product_id,)).fetchone()
+    if product is None:
+        return error_response("Medicine not found.", 404, "not_found")
+    return jsonify(product=serialize_product(product),
+                   alternatives=[] if product["blocked"]
+                   else alternatives(db, product),
+                   note="Same composition, strength and form. You choose - "
+                        "nothing is substituted automatically, the "
+                        "prescription rule stays the same, and the pharmacist "
+                        "confirms before dispensing.")
+
+
 @bp.get("/api/products/<int:product_id>/alternatives")
 @auth.require_role("customer")
 def product_alternatives(product_id):
@@ -226,7 +262,7 @@ def product_alternatives(product_id):
     if product is None:
         return error_response("Medicine not found.", 404, "not_found")
     return jsonify(product=serialize_product(product),
-                   alternatives=alternatives(db, product),
+                   alternatives=[] if product["blocked"] else alternatives(db, product),
                    note="Same composition, strength and form. You choose - "
                         "nothing is substituted automatically, the "
                         "prescription rule stays the same, and the pharmacist "
@@ -461,7 +497,7 @@ def _verification_error(exc):
 @auth.require_role("customer")
 def my_order_verification(order_id):
     """MediNearby Verification: the owning customer accepts the scanned
-    medicine, or rejects it with a reason. There is no auto-accept, and
+    medicine, or rejects it with a reason. Silence is never acceptance, and
     the customer may still cancel the order any time before pickup."""
     db = get_db()
     order = get_order(db, order_id)
@@ -483,7 +519,8 @@ def _user_json(user) -> dict:
         data["username"] = user["username"]
     if user["role"] == "pharmacy":
         shop = auth.pharmacy_for_user(get_db(), user["id"])
-        data["shop"] = ({"name": shop["shop_name"], "address": shop["address"]}
+        data["shop"] = ({"name": shop["shop_name"], "address": shop["address"],
+                         "alerts_enabled": bool(shop["alerts_enabled"])}
                         if shop else None)
     return data
 
@@ -703,11 +740,30 @@ def pharmacy_orders():
         """,
         (shop["id"], shop["id"], iso(utcnow() - timedelta(days=1))),
     ).fetchall()
-    return jsonify(orders=[
+    return jsonify(alerts_enabled=bool(shop["alerts_enabled"]), orders=[
         serialize_order(db, r,
                         customer="proposal" if r["status"] == "SEARCHING" else "full",
                         prescription="summary" if r["status"] == "SEARCHING" else "full")
         for r in rows])
+
+
+@bp.post("/api/pharmacy/alerts")
+@auth.require_role("pharmacy")
+def pharmacy_alerts():
+    """Owner On/Off for the ringing alarm. Off silences the in-app alarm
+    and the FCM push for THIS shop only; orders still arrive quietly."""
+    shop, error = _my_shop()
+    if error:
+        return error
+    body = request.get_json(silent=True) or {}
+    if not isinstance(body.get("enabled"), bool):
+        return error_response("Please choose alerts on or off.", 400,
+                              "validation_error")
+    db = get_db()
+    db.execute("UPDATE pharmacies SET alerts_enabled = ? WHERE id = ?",
+               (1 if body["enabled"] else 0, shop["id"]))
+    db.commit()
+    return jsonify(alerts_enabled=body["enabled"])
 
 
 @bp.post("/api/pharmacy/orders/<int:order_id>/<action>")
@@ -931,11 +987,12 @@ def rider_action(order_id, action):
     order = get_order(db, order_id)
     if (action == "picked-up" and order["status"] == "RIDER_ASSIGNED"
             and order["rider_id"] == user["id"]
-            and verification_state(db, order_id) != "accepted"):
+            and verification_state(db, order_id)
+            not in ("accepted", "timed_out")):
         return error_response(
-            "Pickup is blocked until the customer accepts MediNearby "
-            "Verification. Scan every medicine at the pharmacy, then "
-            "wait for the customer to review and accept it.",
+            "Pickup is blocked for now. Scan every medicine at the "
+            "pharmacy; the customer then has 3 minutes to confirm it. "
+            "If they do not respond in time, you may pick it up.",
             409, "verification_required")
     if action == "accept":
         done = transition(db, order_id, expected, new, rider_id=user["id"])
