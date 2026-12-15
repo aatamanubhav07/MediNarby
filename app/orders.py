@@ -73,10 +73,18 @@ def _text(value, field: str, minimum: int, maximum: int) -> str:
 def normalize_phone(value) -> str:
     """One canonical form (+91XXXXXXXXXX) so 098..., +91 98... and 98...
     are all recognised as the same customer."""
-    match = PHONE_RE.match(str(value or "").strip())
+    match = PHONE_RE.match(re.sub(r"[\s-]", "", str(value or "")))
     if not match:
         raise ValidationError("Enter a valid 10-digit Indian mobile number.")
     return "+91" + match.group(1)
+
+
+def optional_coordinates(lat, lng):
+    """A delivery pin is optional: a complete address is enough, and no
+    fake default pin is ever saved. Half a pin is still an error."""
+    if lat in (None, "") and lng in (None, ""):
+        return None, None
+    return valid_coordinates(lat, lng)
 
 
 def valid_coordinates(lat, lng) -> tuple[float, float]:
@@ -230,7 +238,7 @@ def validate_order(db: sqlite3.Connection, payload: dict, prescription=None,
     notes = _text(customer.get("notes") or "", "Notes", 0, 300)
     phone = (account["mobile"] if account is not None
              else normalize_phone(customer.get("phone")))
-    lat, lng = valid_coordinates(customer.get("lat"), customer.get("lng"))
+    lat, lng = optional_coordinates(customer.get("lat"), customer.get("lng"))
     products, quantities, subtotal = _priced_items(db, payload.get("items"))
     requires_rx = any(p["prescription_required"] for p in products)
     if requires_rx and prescription is None:
@@ -711,6 +719,9 @@ _VERIFICATION_ACTIVITY = {
                 "will replace or re-scan the medicine at the pharmacy.",
     "accepted": "MediNearby Verification accepted. Your rider can now "
                 "pick up your medicine.",
+    "timed_out": "MediNearby Verification: you did not respond within "
+                 "3 minutes, so your rider may leave the pharmacy for "
+                 "delivery. This was not recorded as your acceptance.",
 }
 
 _ACTIVITY = {
@@ -745,11 +756,11 @@ def _revised_estimate(order, shop, stage_minutes, gps_fresh) -> dict:
     5-minute steps and labelled as taking longer than expected."""
     status = order["status"]
     delivery_leg = 15
-    if shop:
+    if shop and order["customer_lat"] is not None:
         delivery_leg = _distance_minutes(
             shop["lat"], shop["lng"], order["customer_lat"], order["customer_lng"])
     pickup_leg = 10
-    if gps_fresh and status == "PICKED_UP":
+    if gps_fresh and status == "PICKED_UP" and order["customer_lat"] is not None:
         delivery_leg = max(12, _distance_minutes(
             order["rider_lat"], order["rider_lng"],
             order["customer_lat"], order["customer_lng"]))
@@ -774,7 +785,7 @@ def _revised_estimate(order, shop, stage_minutes, gps_fresh) -> dict:
         "remaining_minutes": remaining,
         "extended": extended,
         "basis": "typical time for the stages still left"
-                 + (", shop/rider distance included" if shop else ""),
+                 + (", shop/rider distance included" if shop and order["customer_lat"] is not None else ", address only - no map pin" if order["customer_lat"] is None else ""),
         "message": (f"Revised estimate: about {remaining} more min. "
                     + ("This is taking longer than expected, so the "
                        "estimate has been updated - it is an estimate, "
@@ -1056,7 +1067,9 @@ def serialize_order(db: sqlite3.Connection, order, *, customer: str = "tracking"
         "demo_payment_reference": order["demo_payment_reference"]
         if "demo_payment_reference" in order.keys() else None,
         "pharmacy": shop,  # None while searching -- no shop is invented
-        "customer_location": {"lat": order["customer_lat"], "lng": order["customer_lng"]},
+        "customer_location": ({"lat": order["customer_lat"],
+                               "lng": order["customer_lng"]}
+                              if order["customer_lat"] is not None else None),
         "rider_name": rider_name,
         "rider_location": (
             {"lat": order["rider_lat"], "lng": order["rider_lng"],
