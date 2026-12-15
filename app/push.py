@@ -58,7 +58,7 @@ TIMEOUT_SECONDS = 5
 # (the search window itself is ten minutes); customer updates may wait
 # longer for a phone to come back online.
 TTL_SECONDS = {"new_order": 600, "rider_order": 600,
-               "order_update": 3600, "verification": 3600}
+               "order_update": 3600, "verification": 180}
 STALE_TOKEN_DAYS = 90  # apps re-register on launch; older rows are dead
 _SCOPE = "https://www.googleapis.com/auth/firebase.messaging"
 _DEFAULT_TOKEN_URI = "https://oauth2.googleapis.com/token"
@@ -311,6 +311,7 @@ def notify_new_order(db, config, order_id: int) -> None:
         tokens = _tokens(
             db, "u.role = 'pharmacy' AND t.app = 'partner'"
             " AND EXISTS (SELECT 1 FROM pharmacies p WHERE p.user_id = u.id"
+            "   AND p.alerts_enabled = 1"  # owner turned alerts off: quiet
             "   AND NOT EXISTS (SELECT 1 FROM order_declines d"
             "                   WHERE d.order_id = ? AND d.pharmacy_id = p.id))",
             (order_id,))
