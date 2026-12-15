@@ -1,0 +1,20 @@
+{% extends "dashboard.html" %}
+{% block title %}Pharmacy - MediNearby{% endblock %}
+{% block dashboard_extra %}
+<div class="card gps-card">
+  <strong>Order alerts</strong>
+  <p id="alert-status" class="muted small">New customer orders appear full-screen here.
+    Tap the button once so this page is allowed to ring and vibrate - browsers
+    block sound until you interact. Keep this page open: a website cannot ring
+    a closed phone.</p>
+  <div class="actions">
+    <button id="alerts-toggle" class="btn btn-primary btn-small" type="button">Alerts: On</button>
+    <button id="enable-alerts" class="btn btn-ghost btn-small" type="button">Enable sound / test ring</button>
+  </div>
+  <p id="alerts-off-banner" class="alerts-off" hidden><strong>Alerts are off.</strong>
+    New orders will not ring here or on the app, but they still appear below.</p>
+</div>
+<div id="order-alert" class="order-alert" role="alertdialog" aria-modal="true"
+     aria-label="New order" hidden></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/pharmacy.js') }}?v=11"></script>{% endblock %}
