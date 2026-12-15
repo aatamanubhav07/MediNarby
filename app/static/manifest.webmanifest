@@ -1,0 +1,14 @@
+{
+  "name": "MediNearby",
+  "short_name": "MediNearby",
+  "description": "Medicine delivery from your neighbourhood chemist in Rohtak.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0c263f",
+  "icons": [
+    {"src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/static/icons/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
