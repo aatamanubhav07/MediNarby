@@ -17,8 +17,8 @@ class CommonOtcTest(unittest.TestCase):
         self.p={x["sku"]:x for x in self.c.get("/api/products?limit=500").get_json()["products"]}
     def tearDown(self): self.tmp.cleanup()
     def test_counts_traps_categories_search(self):
-        self.assertEqual(len(self.p),153)
-        self.assertEqual(sum(not x["prescription_required"] for x in self.p.values()),65)
+        self.assertEqual(len(self.p),196)
+        self.assertEqual(sum(not x["prescription_required"] for x in self.p.values()),108)
         for sku in ("MED-103","MED-104","MED-105"): # diclofenac sprays/gel
             self.assertTrue(self.p[sku]["prescription_required"],sku)
         self.assertFalse(self.p["COM-039"]["prescription_required"]) # Moov Ayurvedic ointment
@@ -42,7 +42,7 @@ class CommonOtcTest(unittest.TestCase):
         conn.execute("UPDATE products SET price_paise=9999 WHERE sku='MED-001'"); conn.commit(); conn.close()
         init_db(self.db); init_db(self.db)
         conn=connect(self.db)
-        self.assertEqual(conn.execute("SELECT COUNT(*) n FROM products WHERE active=1").fetchone()["n"],153)
+        self.assertEqual(conn.execute("SELECT COUNT(*) n FROM products WHERE active=1").fetchone()["n"],196)
         self.assertEqual(conn.execute("SELECT price_paise FROM products WHERE sku='MED-001'").fetchone()[0],9999)
         self.assertEqual(conn.execute("SELECT COUNT(*) n FROM (SELECT sku FROM products GROUP BY sku HAVING COUNT(*)>1)").fetchone()["n"],0)
         conn.close()
