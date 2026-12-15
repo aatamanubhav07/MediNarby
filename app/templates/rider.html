@@ -1,0 +1,9 @@
+{% extends "dashboard.html" %}
+{% block title %}Rider - MediNearby{% endblock %}
+{% block dashboard_extra %}
+<div class="card gps-card">
+  <strong>Live location</strong>
+  <p id="gps-status" class="muted small">Your location is shared with the customer only while you have an accepted order, and only after you allow location access.</p>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/rider.js') }}?v=11"></script>{% endblock %}
