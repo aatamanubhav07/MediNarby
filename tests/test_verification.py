@@ -122,7 +122,10 @@ class VerificationTest(_flow.MediNearbyTest):
         self.assertEqual(self.tracked(token)["verification"],
                          {"state": "not_started", "round": 0,
                           "rejection_reason": "", "submitted_at": None,
-                          "accepted_at": None, "items": []})
+                          "accepted_at": None, "ready_at": None,
+                          "deadline_at": None, "seconds_left": None,
+                          "timed_out_at": None, "response_seconds": 180,
+                          "items": []})
         product_id = self.products["MED-014"]["id"]
         good = {"product_id": product_id, "barcode": "TEST-MED014",
                 "batch": "B1", "expiry": FUTURE}
