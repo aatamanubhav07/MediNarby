@@ -130,7 +130,7 @@ def create_customer(conn: sqlite3.Connection, name: str, mobile: str,
     if conn.execute("SELECT 1 FROM users WHERE username = ? OR mobile = ?",
                     (username, mobile)).fetchone():
         raise AccountExistsError(
-            "An account with this mobile number already exists. Please log in.")
+            "You already have an account. Please log in.")
     try:
         conn.execute(
             "INSERT INTO users (username, password_hash, role, display_name,"
@@ -140,7 +140,7 @@ def create_customer(conn: sqlite3.Connection, name: str, mobile: str,
     except sqlite3.IntegrityError:  # two signups for one number at once
         conn.rollback()
         raise AccountExistsError(
-            "An account with this mobile number already exists. Please log in.") from None
+            "You already have an account. Please log in.") from None
     return conn.execute("SELECT * FROM users WHERE username = ?",
                         (username,)).fetchone()
 
