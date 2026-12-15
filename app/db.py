@@ -72,7 +72,8 @@ CREATE TABLE IF NOT EXISTS pharmacies (
     address    TEXT NOT NULL,
     lat        REAL NOT NULL,
     lng        REAL NOT NULL,
-    created_at TEXT NOT NULL
+    created_at TEXT NOT NULL,
+    alerts_enabled INTEGER NOT NULL DEFAULT 1  -- owner On/Off; orders still arrive
 );
 
 -- Master catalog: medicine names and prices only. There is no quantity
@@ -122,8 +123,8 @@ CREATE TABLE {name} (
     customer_phone       TEXT NOT NULL,
     customer_address     TEXT NOT NULL,
     customer_notes       TEXT NOT NULL DEFAULT '',
-    customer_lat         REAL NOT NULL,
-    customer_lng         REAL NOT NULL,
+    customer_lat         REAL,  -- optional pin; complete address is enough
+    customer_lng         REAL,
     status               TEXT NOT NULL CHECK (status IN (
                              'SEARCHING','VERIFYING_PRESCRIPTION','ACCEPTED',
                              'RIDER_ASSIGNED','PICKED_UP','DELIVERED',
@@ -241,18 +242,21 @@ CREATE TABLE IF NOT EXISTS product_barcodes (
 );
 
 -- One current verification per order, plus every round's scanned items.
--- States: awaiting_pharmacy | awaiting_customer | rejected | accepted
--- (no row = not started). Pickup is blocked until the customer accepts;
--- there is no auto-accept anywhere.
+-- States: awaiting_pharmacy | awaiting_customer | rejected | accepted |
+-- timed_out (no row = not started). Pickup is blocked while the customer
+-- has their 3 minutes; timed_out means they did not respond - it is
+-- NEVER recorded as an acceptance.
 CREATE TABLE IF NOT EXISTS order_verifications (
     order_id         INTEGER PRIMARY KEY REFERENCES orders(id) ON DELETE CASCADE,
     state            TEXT NOT NULL CHECK (state IN
                          ('awaiting_pharmacy', 'awaiting_customer',
-                          'rejected', 'accepted')),
+                          'rejected', 'accepted', 'timed_out')),
     round            INTEGER NOT NULL DEFAULT 1,
     rejection_reason TEXT NOT NULL DEFAULT '',
     submitted_at     TEXT NOT NULL,
     accepted_at      TEXT,
+    ready_at         TEXT,  -- all items ready for customer; 3-min clock starts here
+    timed_out_at     TEXT,
     state_since_at   TEXT NOT NULL  -- for the honest waiting/delay display
 );
 CREATE TABLE IF NOT EXISTS order_verification_items (
@@ -497,6 +501,8 @@ _ADDED_COLUMNS = {
         "source_note": "TEXT NOT NULL DEFAULT ''",
     },
     "sessions": {"kind": "TEXT NOT NULL DEFAULT 'cookie'"},
+    "pharmacies": {"alerts_enabled": "INTEGER NOT NULL DEFAULT 1"},
+    "order_verifications": {"ready_at": "TEXT", "timed_out_at": "TEXT"},
     "orders": {"customer_id": "INTEGER REFERENCES users(id)",
                "cancelled_by": "TEXT", "cancel_reason": "TEXT NOT NULL DEFAULT ''",
                "cancelled_at": "TEXT",
@@ -525,6 +531,60 @@ def _ensure_columns(conn: sqlite3.Connection) -> None:
                 conn.execute(f"ALTER TABLE {table} ADD COLUMN {name} {spec}")
 
 
+def _rebuild(conn, table, create_sql):
+    """Rebuild one table (SQLite cannot widen a CHECK / drop NOT NULL),
+    copying every column the new shape shares with the old one."""
+    old = [r["name"] for r in conn.execute(f"PRAGMA table_info({table})")]
+    conn.execute("PRAGMA foreign_keys = OFF")
+    try:
+        conn.execute("BEGIN")
+        conn.execute(create_sql)
+        new = [r["name"] for r in
+               conn.execute(f"PRAGMA table_info({table}_new)")]
+        common = ", ".join(c for c in new if c in old)
+        conn.execute(f"INSERT INTO {table}_new ({common})"
+                     f" SELECT {common} FROM {table}")
+        conn.execute(f"DROP TABLE {table}")
+        conn.execute(f"ALTER TABLE {table}_new RENAME TO {table}")
+        conn.execute("COMMIT")
+    except Exception:
+        conn.execute("ROLLBACK")
+        raise
+    finally:
+        conn.execute("PRAGMA foreign_keys = ON")
+
+
+def _migrate_optional_pin(conn):
+    """The delivery pin used to be NOT NULL; a complete address alone
+    must now be enough, with no fake default coordinates."""
+    info = {r["name"]: r for r in conn.execute("PRAGMA table_info(orders)")}
+    if info.get("customer_lat") is not None and info["customer_lat"]["notnull"]:
+        _rebuild(conn, "orders", ORDERS_TABLE.format(name="orders_new"))
+
+
+_VERIFICATION_TABLE = """
+CREATE TABLE order_verifications_new (
+    order_id INTEGER PRIMARY KEY REFERENCES orders(id) ON DELETE CASCADE,
+    state TEXT NOT NULL CHECK (state IN ('awaiting_pharmacy',
+        'awaiting_customer', 'rejected', 'accepted', 'timed_out')),
+    round INTEGER NOT NULL DEFAULT 1,
+    rejection_reason TEXT NOT NULL DEFAULT '',
+    submitted_at TEXT NOT NULL, accepted_at TEXT,
+    ready_at TEXT, timed_out_at TEXT, state_since_at TEXT NOT NULL
+)"""
+
+
+def _migrate_verification_states(conn):
+    if _table_sql(conn, "order_verifications") is None:
+        return
+    if "'timed_out'" not in (_table_sql(conn, "order_verifications") or ""):
+        _rebuild(conn, "order_verifications", _VERIFICATION_TABLE)
+    # A verification already waiting for the customer when this update
+    # lands keeps its real start: state_since_at was that moment.
+    conn.execute("UPDATE order_verifications SET ready_at = state_since_at"
+                 " WHERE state = 'awaiting_customer' AND ready_at IS NULL")
+
+
 def init_db(path: Path) -> None:
     """Create tables if needed, migrate an old database, seed the catalog."""
     conn = connect(path)
@@ -540,6 +600,9 @@ def init_db(path: Path) -> None:
         _ensure_columns(conn)
         conn.executescript(REST_SCHEMA)
         _ensure_columns(conn)  # order_items may have just been created old-style
+        _migrate_optional_pin(conn)
+        _migrate_verification_states(conn)
+        conn.executescript(REST_SCHEMA)  # indexes a rebuild may have dropped
         seed_catalog(conn)
         conn.commit()
     finally:
