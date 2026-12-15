@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block title %}My orders - MediNearby{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <h1>My orders</h1>
+  <p class="muted">Every order on your account, newest first. Tap one for live tracking.</p>
+</section>
+<p id="orders-error" class="error" role="alert" hidden></p>
+<div id="my-orders" class="order-list"><p class="muted">Loading your orders...</p></div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/my_orders.js') }}?v=11"></script>{% endblock %}
