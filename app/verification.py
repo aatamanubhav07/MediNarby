@@ -15,9 +15,11 @@ server then checks, honestly and only as far as the data allows:
   unknown barcode is this medicine; only then is the mapping saved
   (catalog data, never stock) and later orders recognise it.
 - The customer then sees name, salt, batch and expiry and accepts or
-  rejects. There is NO auto-accept: pickup stays blocked until the
-  customer accepts, and a rejection means the rider replaces or
-  re-scans the medicine and submits a new round.
+  rejects, with exactly 3 minutes from the moment ALL items are ready
+  for them. A rejection means the rider replaces or re-scans the
+  medicine and submits a new round. If the customer simply does not
+  respond in those 3 minutes the rider may leave for delivery, recorded
+  honestly as timed_out - never as an acceptance.
 
 GS1 DataMatrix codes (on some packs) can encode AI 01 (GTIN), AI 17
 (expiry YYMMDD) and AI 10 (batch); both the parenthesised form a
@@ -31,11 +33,12 @@ from __future__ import annotations
 import calendar
 import json
 import re
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 from .catalog import composition_text
 from .utils import iso, utcnow
 
+CUSTOMER_RESPONSE_SECONDS = 180  # exactly 3 minutes, founder's rule
 _BARCODE_RE = re.compile(r"^[A-Z0-9]{4,64}$")
 _EXPIRY_RE = re.compile(r"^(\d{4})-(\d{2})(?:-(\d{2}))?$")
 _AI_RE = re.compile(r"\((\d{2,4})\)")
@@ -158,7 +161,51 @@ def reset_verification(db, order_id: int) -> None:
     db.execute("DELETE FROM order_verifications WHERE order_id = ?", (order_id,))
 
 
+def _parse(value):
+    try:
+        m = datetime.fromisoformat(str(value))
+    except (TypeError, ValueError):
+        return None
+    return m if m.tzinfo else m.replace(tzinfo=timezone.utc)
+
+
+def apply_verification_timeouts(db, order_id=None) -> list[int]:
+    """Lazy, no cron: an awaiting_customer verification whose 3 minutes
+    are over becomes timed_out (customer did not respond - NOT accepted)
+    just before any API read/action, so a rider pickup after the deadline
+    succeeds even if nobody polled in between."""
+    from .utils import utcnow as _now
+    now, done = _now(), []
+    where = "AND v.order_id = ?" if order_id is not None else ""
+    rows = db.execute(
+        "SELECT v.* FROM order_verifications v JOIN orders o ON o.id = v.order_id"
+        " WHERE v.state = 'awaiting_customer' AND o.status = 'RIDER_ASSIGNED' "
+        + where, (order_id,) if order_id is not None else ()).fetchall()
+    for row in rows:
+        ready = _parse(row["ready_at"] or row["state_since_at"])
+        if ready is None or now < ready + timedelta(
+                seconds=CUSTOMER_RESPONSE_SECONDS):
+            continue
+        cur = db.execute(
+            "UPDATE order_verifications SET state = 'timed_out',"
+            " timed_out_at = ?, state_since_at = ?"
+            " WHERE order_id = ? AND state = 'awaiting_customer'",
+            (iso(now), iso(now), row["order_id"]))
+        if cur.rowcount == 1:
+            _event(db, row["order_id"], "VERIFICATION_TIMED_OUT",
+                   "MediNearby Verification: the customer did not respond "
+                   "within 3 minutes. This is not an acceptance; the rider "
+                   "may now leave the pharmacy for delivery.")
+            db.execute("UPDATE orders SET updated_at = ? WHERE id = ?",
+                       (iso(now), row["order_id"]))
+            done.append(row["order_id"])
+    if done:
+        db.commit()
+    return done
+
+
 def verification_state(db, order_id: int) -> str:
+    apply_verification_timeouts(db, order_id)
     row = db.execute("SELECT state FROM order_verifications WHERE order_id = ?",
                      (order_id,)).fetchone()
     return row["state"] if row else "not_started"
@@ -166,11 +213,16 @@ def verification_state(db, order_id: int) -> str:
 
 def verification_for(db, order_id: int) -> tuple[dict, str | None]:
     """(public verification JSON, state_since_at for the delay display)."""
+    apply_verification_timeouts(db, order_id)
     row = db.execute("SELECT * FROM order_verifications WHERE order_id = ?",
                      (order_id,)).fetchone()
     if row is None:
         return ({"state": "not_started", "round": 0, "rejection_reason": "",
-                 "submitted_at": None, "accepted_at": None, "items": []}, None)
+                 "submitted_at": None, "accepted_at": None, "ready_at": None,
+                 "deadline_at": None, "seconds_left": None,
+                 "timed_out_at": None,
+                 "response_seconds": CUSTOMER_RESPONSE_SECONDS,
+                 "items": []}, None)
     items = db.execute(
         "SELECT v.*, i.name_snapshot, i.quantity, p.composition_json,"
         " p.dosage_form FROM order_verification_items v"
@@ -179,8 +231,19 @@ def verification_for(db, order_id: int) -> tuple[dict, str | None]:
         " JOIN products p ON p.id = v.product_id"
         " WHERE v.order_id = ? AND v.round = ? ORDER BY i.id",
         (order_id, row["round"])).fetchall()
+    ready = _parse(row["ready_at"]) if row["ready_at"] else None
+    deadline = (ready + timedelta(seconds=CUSTOMER_RESPONSE_SECONDS)
+                if ready else None)
+    from .utils import utcnow as _now
     return ({
         "state": row["state"], "round": row["round"],
+        "ready_at": row["ready_at"],
+        "deadline_at": iso(deadline) if deadline else None,
+        "seconds_left": (max(0, int((deadline - _now()).total_seconds()))
+                         if deadline and row["state"] == "awaiting_customer"
+                         else 0 if deadline else None),
+        "timed_out_at": row["timed_out_at"],
+        "response_seconds": CUSTOMER_RESPONSE_SECONDS,
         "rejection_reason": row["rejection_reason"],
         "submitted_at": row["submitted_at"], "accepted_at": row["accepted_at"],
         "items": [{
@@ -237,7 +300,10 @@ def submit_verification(db, config, order, rider_id: int, payload) -> None:
              "awaiting_customer": "This verification is already with the "
                                   "customer for review.",
              "accepted": "The customer has already accepted this "
-                         "verification."}[current["state"]], 409, "conflict")
+                         "verification.",
+             "timed_out": "The customer did not respond within 3 minutes, "
+                          "so you may pick up the medicine now."}
+            [current["state"]], 409, "conflict")
     raw_items = (payload or {}).get("items") if isinstance(payload, dict) else None
     if not isinstance(raw_items, list):
         raise VerificationError("Scan every medicine in this order first.")
@@ -307,13 +373,18 @@ def submit_verification(db, config, order, rider_id: int, payload) -> None:
     now = iso()
     db.execute(
         "INSERT INTO order_verifications (order_id, state, round,"
-        " rejection_reason, submitted_at, accepted_at, state_since_at)"
-        " VALUES (?, ?, ?, '', ?, NULL, ?)"
+        " rejection_reason, submitted_at, accepted_at, ready_at,"
+        " timed_out_at, state_since_at)"
+        " VALUES (?, ?, ?, '', ?, NULL, ?, NULL, ?)"
         " ON CONFLICT(order_id) DO UPDATE SET state = excluded.state,"
         " round = excluded.round, rejection_reason = '',"
         " submitted_at = excluded.submitted_at, accepted_at = NULL,"
+        " ready_at = excluded.ready_at, timed_out_at = NULL,"
         " state_since_at = excluded.state_since_at",
-        (order["id"], state, round_no, now, now))
+        # All items are submitted together, so ready-for-customer (and
+        # the 3-minute clock) is now, or the pharmacy confirm below.
+        (order["id"], state, round_no, now,
+         now if state == "awaiting_customer" else None, now))
     db.executemany(
         "INSERT INTO order_verification_items (order_id, round, product_id,"
         " barcode, batch, expiry, near_expiry, barcode_matched,"
@@ -327,8 +398,8 @@ def submit_verification(db, config, order, rider_id: int, payload) -> None:
            "the pharmacy. " + ("A barcode is not in the catalog yet, so "
                                "the pharmacy must confirm it first."
                                if unknown else
-                               "Every barcode matched the catalog. Waiting "
-                               "for the customer to review and accept."))
+                               "Every barcode matched the catalog. The customer "
+                               "has 3 minutes to review it."))
     db.commit()
 
 
@@ -382,12 +453,13 @@ def pharmacy_confirm(db, order, pharmacy_id: int, payload) -> None:
                     "UPDATE order_verification_items SET barcode_matched = 1,"
                     " pharmacy_confirmed = 1 WHERE id = ?", (item["id"],))
         db.execute("UPDATE order_verifications SET state = 'awaiting_customer',"
-                   " state_since_at = ? WHERE order_id = ?", (now, order["id"]))
+                   " ready_at = ?, timed_out_at = NULL, state_since_at = ?"
+                   " WHERE order_id = ?", (now, now, order["id"]))
         db.execute("UPDATE orders SET updated_at = ? WHERE id = ?",
                    (now, order["id"]))
         _event(db, order["id"], "VERIFICATION_AWAITING_CUSTOMER",
                "MediNearby Verification: the pharmacy confirmed the "
-               "barcode. Waiting for the customer to review and accept.")
+               "barcode. The customer has 3 minutes to review it.")
         db.execute("COMMIT")
     except Exception:
         if db.in_transaction:
@@ -397,11 +469,13 @@ def pharmacy_confirm(db, order, pharmacy_id: int, payload) -> None:
 
 def customer_decision(db, order, payload) -> None:
     """The customer accepts the verified medicine, or rejects it with a
-    reason and the rider replaces or re-scans it. Never auto-accepted."""
+    reason and the rider replaces or re-scans it. A late answer is still
+    honoured until pickup; silence is timed_out, never an acceptance."""
+    apply_verification_timeouts(db, order["id"])
     row = db.execute("SELECT * FROM order_verifications WHERE order_id = ?",
                      (order["id"],)).fetchone()
     if (order["status"] != "RIDER_ASSIGNED" or row is None
-            or row["state"] != "awaiting_customer"):
+            or row["state"] not in ("awaiting_customer", "timed_out")):
         raise VerificationError(
             "There is no MediNearby Verification waiting for your review "
             "on this order.", 409, "conflict")
