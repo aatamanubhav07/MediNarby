@@ -8,7 +8,7 @@ tracks it live on a map. Estimated delivery: about 40 minutes.
 
 **Features:**
 
-1. **Medicine library** — 153 seeded items (65 no-prescription, 85
+1. **Medicine library** — 196 seeded items (108 no-prescription, 85
    prescription-required, 3 blocked controlled), search by name/salt/brand/
    category, every medicine badged, CSV import for a full licensed library
 2. **Generic salt-matching** — exact salts + strengths + form, per-unit savings,
@@ -24,8 +24,10 @@ tracks it live on a map. Estimated delivery: about 40 minutes.
 6. **MediNearby Verification** — the rider scans every pack's barcode, batch
    and expiry at the pharmacy; a wrong or expired medicine is blocked, an
    unknown barcode is confirmed by the pharmacy before it is mapped, and
-   pickup stays blocked until the customer accepts. No auto-accept
-   (docs/VERIFICATION.md)
+   the customer has 3 minutes to confirm; silence is recorded as a
+   timeout, never an acceptance, and only then may the rider leave
+   (docs/VERIFICATION.md). Map pin optional (complete address is enough);
+   pharmacy owners can turn order alerts off (orders still show quietly)
 7. **App-ready** — API-first JSON, bearer tokens, installable PWA; a Flutter /
    React Native app can use the same backend (docs/API.md)
 
@@ -227,7 +229,7 @@ verify it with a pharmacist or load a licensed library with
 design+login, or order-scenarios) is
 migrated automatically — order ids, tracking links and statuses are kept, the
 12 old test items are deactivated so they never linger as orderable duplicates
-(old orders keep their snapshots), and the 153-item library is seeded without
+(old orders keep their snapshots), and the 196-item library is seeded without
 overwriting pharmacist-edited rows. An old single-pharmacy login has no shop
 details, so run `python setup_users.py` once. Test data only? Deleting
 `medinearby.db` and starting fresh is equally fine.
@@ -242,13 +244,15 @@ medinearby-mvp/
   import_catalog.py   load a licensed library CSV (+ catalog_template.csv)
   barcodes.py         shell-only catalog barcode mappings + TEST demo codes
   demo_order.py       shell-only countdown/delay demo for your own test order
-  docs/               API, verification, scanner, medicine library, app/PWA
+  add_product_photo.py  import our own shop pack photos (docs/PRODUCT_PHOTOS.md)
+  tools/              make_pack_images.py = original pack illustrations
+  docs/               API, verification, scanner, medicine library, product photos, app/PWA
   .env.example        configuration template (copy to .env)
   app/
     __init__.py       app factory, security headers
     config.py         environment / .env settings
     db.py             SQLite schema, legacy migration, connections
-    catalog.py        medicine library + salt-matching (data/ = 153-item seed)
+    catalog.py        medicine library + salt-matching (data/ = 196-item seed)
     scanner.py        strict prescription scanner (never approves; pharmacist does)
     catalog_import.py CSV library validation/import
     auth.py           password hashing, sessions, role guard, shops
