@@ -1,0 +1,4246 @@
+[
+  {
+    "sku": "MED-001",
+    "name": "Crocin Advance 500",
+    "brand": "Crocin Advance",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Paracetamol",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 2000,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Plain paracetamol; not in H/H1/X; Schedule K household remedy example. Test price."
+  },
+  {
+    "sku": "MED-002",
+    "name": "Calpol 500",
+    "brand": "Calpol",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Paracetamol",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 1500,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Plain paracetamol; not in H/H1/X; Schedule K household remedy example. Test price."
+  },
+  {
+    "sku": "MED-003",
+    "name": "Dolo 500",
+    "brand": "Dolo",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Paracetamol",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 1500,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Plain paracetamol; not in H/H1/X; Schedule K household remedy example. Test price."
+  },
+  {
+    "sku": "MED-004",
+    "name": "Dolo 650",
+    "brand": "Dolo",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Paracetamol",
+        "strength": "650 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 3200,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Plain paracetamol; not in H/H1/X. Test price."
+  },
+  {
+    "sku": "MED-005",
+    "name": "Calpol 650",
+    "brand": "Calpol",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Paracetamol",
+        "strength": "650 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 3200,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Plain paracetamol; not in H/H1/X. Test price."
+  },
+  {
+    "sku": "MED-006",
+    "name": "Jan Aushadhi Paracetamol 650 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Paracetamol",
+        "strength": "650 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 1600,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Plain paracetamol; not in H/H1/X. Test price."
+  },
+  {
+    "sku": "MED-007",
+    "name": "Jan Aushadhi Paracetamol Paediatric Oral Suspension",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Paracetamol",
+        "strength": "125 mg/5 ml"
+      }
+    ],
+    "dosage_form": "oral suspension",
+    "pack_size": "60 ml",
+    "price_paise": 3000,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Jan Aushadhi paediatric suspension in PMBJP list. Test price."
+  },
+  {
+    "sku": "MED-008",
+    "name": "Calpol 120 mg/5 ml Suspension",
+    "brand": "Calpol",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Paracetamol",
+        "strength": "120 mg/5 ml"
+      }
+    ],
+    "dosage_form": "oral suspension",
+    "pack_size": "60 ml",
+    "price_paise": 4000,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Plain paracetamol suspension. Test price."
+  },
+  {
+    "sku": "MED-009",
+    "name": "Limcee 500",
+    "brand": "Limcee",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ascorbic Acid",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Vitamins",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Vitamin C 500 mg; not in H/H1/X lists checked. Test price."
+  },
+  {
+    "sku": "MED-010",
+    "name": "Uprise-D3 60K",
+    "brand": "Uprise-D3",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Cholecalciferol",
+        "strength": "60000 IU"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "12 capsules",
+    "price_paise": 30000,
+    "price_type": "test",
+    "category": "Vitamins",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Vitamin D3; retailer listing says prescription not required. High dose - pharmacist advice. Test price."
+  },
+  {
+    "sku": "MED-011",
+    "name": "Shelcal 500",
+    "brand": "Shelcal",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Calcium",
+        "strength": "500 mg"
+      },
+      {
+        "salt": "Cholecalciferol",
+        "strength": "250 IU"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 13000,
+    "price_type": "test",
+    "category": "Vitamins",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Elemental calcium + D3 as listed. Test price."
+  },
+  {
+    "sku": "MED-012",
+    "name": "Folvite 5 mg",
+    "brand": "Folvite",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Folic Acid",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 5000,
+    "price_type": "test",
+    "category": "Vitamins",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Folic acid 5 mg; seed pack to verify. Test price."
+  },
+  {
+    "sku": "MED-013",
+    "name": "Evion 400",
+    "brand": "Evion",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Tocopheryl Acetate",
+        "strength": "400 mg"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "10 capsules",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "Vitamins",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Vitamin E; seed pack to verify. Test price."
+  },
+  {
+    "sku": "MED-014",
+    "name": "Electral ORS Powder",
+    "brand": "Electral",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Glucose",
+        "strength": "13.5 g"
+      },
+      {
+        "salt": "Sodium Chloride",
+        "strength": "2.6 g"
+      },
+      {
+        "salt": "Potassium Chloride",
+        "strength": "1.5 g"
+      },
+      {
+        "salt": "Sodium Citrate",
+        "strength": "2.9 g"
+      }
+    ],
+    "dosage_form": "powder",
+    "pack_size": "21.8 g sachet",
+    "price_paise": 2500,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "WHO ORS formula per Electral SmPC/pack listing. Test price."
+  },
+  {
+    "sku": "MED-015",
+    "name": "Digene Gel",
+    "brand": "Digene",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Dried Aluminium Hydroxide Gel",
+        "strength": "250 mg/5 ml"
+      },
+      {
+        "salt": "Magnesium Hydroxide",
+        "strength": "250 mg/5 ml"
+      },
+      {
+        "salt": "Methyl Polysiloxane",
+        "strength": "50 mg/5 ml"
+      }
+    ],
+    "dosage_form": "gel",
+    "pack_size": "400 ml",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antacid gel composition from tender listing; verify current pack. Test price."
+  },
+  {
+    "sku": "MED-016",
+    "name": "Povidone Iodine 10% Solution (Generic)",
+    "brand": "Generic",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Povidone Iodine",
+        "strength": "10 %"
+      }
+    ],
+    "dosage_form": "solution",
+    "pack_size": "1 bottle",
+    "price_paise": 9000,
+    "price_type": "test",
+    "category": "First aid & topical",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Generic povidone iodine 10% solution; seed pack to verify. Test price."
+  },
+  {
+    "sku": "MED-017",
+    "name": "Ispaghula Husk (Generic)",
+    "brand": "Generic",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ispaghula Husk",
+        "strength": "95 %"
+      }
+    ],
+    "dosage_form": "powder",
+    "pack_size": "100 g",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Ispaghula husk 100 g in tender listing. Test price."
+  },
+  {
+    "sku": "MED-018",
+    "name": "Brufen 400",
+    "brand": "Brufen",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ibuprofen",
+        "strength": "400 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 4500,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Ibuprofen named in Schedule H - Rx despite common counter sale. Test price."
+  },
+  {
+    "sku": "MED-019",
+    "name": "Jan Aushadhi Ibuprofen 400 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ibuprofen",
+        "strength": "400 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 1200,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Ibuprofen named in Schedule H - Rx despite common counter sale. Test price."
+  },
+  {
+    "sku": "MED-020",
+    "name": "Combiflam",
+    "brand": "Combiflam",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ibuprofen",
+        "strength": "400 mg"
+      },
+      {
+        "salt": "Paracetamol",
+        "strength": "325 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "20 tablets",
+    "price_paise": 5700,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Contains Schedule H ibuprofen. Test price."
+  },
+  {
+    "sku": "MED-021",
+    "name": "Ibugesic Plus",
+    "brand": "Ibugesic Plus",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ibuprofen",
+        "strength": "400 mg"
+      },
+      {
+        "salt": "Paracetamol",
+        "strength": "325 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "20 tablets",
+    "price_paise": 4200,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Contains Schedule H ibuprofen. Test price."
+  },
+  {
+    "sku": "MED-022",
+    "name": "Voveran 50",
+    "brand": "Voveran",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Diclofenac",
+        "strength": "50 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Diclofenac sodium/potassium/acid in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-023",
+    "name": "Jonac 50",
+    "brand": "Jonac",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Diclofenac",
+        "strength": "50 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 3500,
+    "price_type": "test",
+    "category": "Pain & fever",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Diclofenac sodium/potassium/acid in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-024",
+    "name": "Cetzine 10",
+    "brand": "Cetzine",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Cetirizine",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 3500,
+    "price_type": "test",
+    "category": "Allergy",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cetirizine hydrochloride in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-025",
+    "name": "Alerid 10",
+    "brand": "Alerid",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Cetirizine",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 3000,
+    "price_type": "test",
+    "category": "Allergy",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cetirizine hydrochloride in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-026",
+    "name": "Jan Aushadhi Cetirizine 10 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Cetirizine",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 800,
+    "price_type": "test",
+    "category": "Allergy",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cetirizine hydrochloride in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-027",
+    "name": "Vozet 5",
+    "brand": "Vozet",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Levocetirizine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Allergy",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Levocetirizine in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-028",
+    "name": "Levocet 5",
+    "brand": "Levocet",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Levocetirizine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 4500,
+    "price_type": "test",
+    "category": "Allergy",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Levocetirizine in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-029",
+    "name": "Allegra 120",
+    "brand": "Allegra",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Fexofenadine",
+        "strength": "120 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 20000,
+    "price_type": "test",
+    "category": "Allergy",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Fexofenadine in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-030",
+    "name": "Montair-LC",
+    "brand": "Montair-LC",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Montelukast",
+        "strength": "10 mg"
+      },
+      {
+        "salt": "Levocetirizine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 40000,
+    "price_type": "test",
+    "category": "Allergy",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Levocetirizine/montelukast sodium in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-031",
+    "name": "Telekast-L",
+    "brand": "Telekast-L",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Montelukast",
+        "strength": "10 mg"
+      },
+      {
+        "salt": "Levocetirizine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 36000,
+    "price_type": "test",
+    "category": "Allergy",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Levocetirizine/montelukast sodium in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-032",
+    "name": "Omez 20",
+    "brand": "Omez",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Omeprazole",
+        "strength": "20 mg"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "10 capsules",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Omeprazole in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-033",
+    "name": "Jan Aushadhi Omeprazole 20 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Omeprazole",
+        "strength": "20 mg"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "10 capsules",
+    "price_paise": 1500,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Omeprazole in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-034",
+    "name": "Pan 40",
+    "brand": "Pan",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Pantoprazole",
+        "strength": "40 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 15000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Pantoprazole in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-035",
+    "name": "Pantocid 40",
+    "brand": "Pantocid",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Pantoprazole",
+        "strength": "40 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 13000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Pantoprazole in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-036",
+    "name": "Nexpro 40",
+    "brand": "Nexpro",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Esomeprazole",
+        "strength": "40 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 16000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Esomeprazole in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-037",
+    "name": "Razo 20",
+    "brand": "Razo",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Rabeprazole",
+        "strength": "20 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 14000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Rabeprazole in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-038",
+    "name": "Imodium 2 mg",
+    "brand": "Imodium",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Loperamide",
+        "strength": "2 mg"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "10 capsules",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Loperamide in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-039",
+    "name": "Eldoper",
+    "brand": "Eldoper",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Loperamide",
+        "strength": "2 mg"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "10 capsules",
+    "price_paise": 4000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Loperamide in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-040",
+    "name": "Emeset 4",
+    "brand": "Emeset",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ondansetron",
+        "strength": "4 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 5500,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Ondansetron Schedule H example in sources. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-041",
+    "name": "Ondem 4",
+    "brand": "Ondem",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ondansetron",
+        "strength": "4 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 5000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Ondansetron Schedule H example in sources. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-042",
+    "name": "Domstal 10",
+    "brand": "Domstal",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Domperidone",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 5000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Domperidone in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-043",
+    "name": "Mox 500",
+    "brand": "Mox",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Amoxicillin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "10 capsules",
+    "price_paise": 9000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antibiotics class entry in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-044",
+    "name": "Jan Aushadhi Amoxicillin 500 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Amoxicillin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "10 capsules",
+    "price_paise": 3500,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antibiotics class entry in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-045",
+    "name": "Augmentin 625 Duo",
+    "brand": "Augmentin",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Amoxicillin",
+        "strength": "500 mg"
+      },
+      {
+        "salt": "Clavulanic Acid",
+        "strength": "125 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 22000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antibiotic combination, Schedule H. Test price."
+  },
+  {
+    "sku": "MED-046",
+    "name": "Moxikind-CV 625",
+    "brand": "Moxikind-CV",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Amoxicillin",
+        "strength": "500 mg"
+      },
+      {
+        "salt": "Clavulanic Acid",
+        "strength": "125 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 16500,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antibiotic combination, Schedule H. Test price."
+  },
+  {
+    "sku": "MED-047",
+    "name": "Clavam 625",
+    "brand": "Clavam",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Amoxicillin",
+        "strength": "500 mg"
+      },
+      {
+        "salt": "Clavulanic Acid",
+        "strength": "125 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 15500,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antibiotic combination, Schedule H. Test price."
+  },
+  {
+    "sku": "MED-048",
+    "name": "Azithral 500",
+    "brand": "Azithral",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Azithromycin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "5 tablets",
+    "price_paise": 13000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antibiotics class entry in Schedule H (not H1 list checked). Seed pack. Test price."
+  },
+  {
+    "sku": "MED-049",
+    "name": "Azee 500",
+    "brand": "Azee",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Azithromycin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "5 tablets",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antibiotics class entry in Schedule H (not H1 list checked). Seed pack. Test price."
+  },
+  {
+    "sku": "MED-050",
+    "name": "Taxim-O 200",
+    "brand": "Taxim-O",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Cefixime",
+        "strength": "200 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 14000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H1",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cefixime named in Schedule H1. Test price."
+  },
+  {
+    "sku": "MED-051",
+    "name": "Cefix 200",
+    "brand": "Cefix",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Cefixime",
+        "strength": "200 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 11000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H1",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cefixime named in Schedule H1. Test price."
+  },
+  {
+    "sku": "MED-052",
+    "name": "Ciplox 500",
+    "brand": "Ciplox",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ciprofloxacin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Ciprofloxacin in Schedule H (not in H1 list checked). Seed pack. Test price."
+  },
+  {
+    "sku": "MED-053",
+    "name": "Cifran 500",
+    "brand": "Cifran",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ciprofloxacin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 5500,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Ciprofloxacin in Schedule H (not in H1 list checked). Seed pack. Test price."
+  },
+  {
+    "sku": "MED-054",
+    "name": "Levoflox 500",
+    "brand": "Levoflox",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Levofloxacin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H1",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Levofloxacin named in Schedule H1. Test price."
+  },
+  {
+    "sku": "MED-055",
+    "name": "Flagyl 400",
+    "brand": "Flagyl",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Metronidazole",
+        "strength": "400 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 3500,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antimicrobial; Rx conservative/Schedule H class. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-056",
+    "name": "Metrogyl 400",
+    "brand": "Metrogyl",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Metronidazole",
+        "strength": "400 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 3000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antimicrobial; Rx conservative/Schedule H class. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-057",
+    "name": "Doxicip 100",
+    "brand": "Doxicip",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Doxycycline",
+        "strength": "100 mg"
+      }
+    ],
+    "dosage_form": "capsule",
+    "pack_size": "10 capsules",
+    "price_paise": 5000,
+    "price_type": "test",
+    "category": "Antibiotics",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Antibiotics class entry in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-058",
+    "name": "Zentel 400",
+    "brand": "Zentel",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Albendazole",
+        "strength": "400 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "1 tablet",
+    "price_paise": 2000,
+    "price_type": "test",
+    "category": "Antiparasitic",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Albendazole in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-059",
+    "name": "Nemozole 400",
+    "brand": "Nemozole",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Albendazole",
+        "strength": "400 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "1 tablet",
+    "price_paise": 1800,
+    "price_type": "test",
+    "category": "Antiparasitic",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Albendazole in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-060",
+    "name": "Acivir 400",
+    "brand": "Acivir",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Acyclovir",
+        "strength": "400 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Antivirals",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Acyclovir in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-061",
+    "name": "Glycomet 500",
+    "brand": "Glycomet",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Metformin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 3000,
+    "price_type": "test",
+    "category": "Diabetes",
+    "schedule": "G",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Metformin in Schedule G; MVP requires prescription conservatively. Test price."
+  },
+  {
+    "sku": "MED-062",
+    "name": "Jan Aushadhi Metformin 500 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Metformin",
+        "strength": "500 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 800,
+    "price_type": "test",
+    "category": "Diabetes",
+    "schedule": "G",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Metformin in Schedule G; MVP requires prescription conservatively. Test price."
+  },
+  {
+    "sku": "MED-063",
+    "name": "Amaryl 2",
+    "brand": "Amaryl",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Glimepiride",
+        "strength": "2 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Diabetes",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Glimepiride in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-064",
+    "name": "Jan Aushadhi Glimepiride 2 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Glimepiride",
+        "strength": "2 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 1000,
+    "price_type": "test",
+    "category": "Diabetes",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Glimepiride in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-065",
+    "name": "Human Actrapid 40 IU/ml",
+    "brand": "Human Actrapid",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Insulin Human",
+        "strength": "40 IU/ml"
+      }
+    ],
+    "dosage_form": "injection",
+    "pack_size": "1 vial",
+    "price_paise": 20000,
+    "price_type": "test",
+    "category": "Diabetes",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Human insulin in Schedule H; insulin also Schedule G/C. Cold chain. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-066",
+    "name": "Telma 40",
+    "brand": "Telma",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Telmisartan",
+        "strength": "40 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Telmisartan in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-067",
+    "name": "Telmikind 40",
+    "brand": "Telmikind",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Telmisartan",
+        "strength": "40 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 6500,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Telmisartan in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-068",
+    "name": "Jan Aushadhi Telmisartan 40 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Telmisartan",
+        "strength": "40 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 1500,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Telmisartan in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-069",
+    "name": "Telma-AM",
+    "brand": "Telma-AM",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Telmisartan",
+        "strength": "40 mg"
+      },
+      {
+        "salt": "Amlodipine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 30000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Both salts Schedule H. Test price; compare per tablet as packs differ."
+  },
+  {
+    "sku": "MED-070",
+    "name": "Telmed AM",
+    "brand": "Telmed AM",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Telmisartan",
+        "strength": "40 mg"
+      },
+      {
+        "salt": "Amlodipine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 14500,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Both salts Schedule H. Test price; compare per tablet as packs differ."
+  },
+  {
+    "sku": "MED-071",
+    "name": "Amlong 5",
+    "brand": "Amlong",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Amlodipine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 4500,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Amlodipine besylate in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-072",
+    "name": "Amlokind 5",
+    "brand": "Amlokind",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Amlodipine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 3000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Amlodipine besylate in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-073",
+    "name": "Jan Aushadhi Amlodipine 5 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Amlodipine",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 700,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Amlodipine besylate in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-074",
+    "name": "Losar 50",
+    "brand": "Losar",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Losartan",
+        "strength": "50 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 9000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Losartan potassium in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-075",
+    "name": "Jan Aushadhi Losartan 50 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Losartan",
+        "strength": "50 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 1500,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Losartan potassium in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-076",
+    "name": "Atorva 10",
+    "brand": "Atorva",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Atorvastatin",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 9000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Atorvastatin in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-077",
+    "name": "Lipikind 10",
+    "brand": "Lipikind",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Atorvastatin",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Atorvastatin in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-078",
+    "name": "Jan Aushadhi Atorvastatin 10 mg",
+    "brand": "Jan Aushadhi",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Atorvastatin",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 1200,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Atorvastatin in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-079",
+    "name": "Rosuvas 10",
+    "brand": "Rosuvas",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Rosuvastatin",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cardiac Schedule H product in source; Rx. Test price."
+  },
+  {
+    "sku": "MED-080",
+    "name": "Cardace 5",
+    "brand": "Cardace",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ramipril",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 14000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Ramipril in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-081",
+    "name": "Aten 50",
+    "brand": "Aten",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Atenolol",
+        "strength": "50 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "14 tablets",
+    "price_paise": 4500,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Atenolol in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-082",
+    "name": "Hipres 50",
+    "brand": "Hipres",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Atenolol",
+        "strength": "50 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "14 tablets",
+    "price_paise": 4000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Atenolol in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-083",
+    "name": "Concor 5",
+    "brand": "Concor",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Bisoprolol",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 13000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cardiac Schedule H product in source; Rx. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-084",
+    "name": "Cilacar 10",
+    "brand": "Cilacar",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Cilnidipine",
+        "strength": "10 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 11000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cardiac Schedule H product in source; Rx. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-085",
+    "name": "Lasix 40",
+    "brand": "Lasix",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Furosemide",
+        "strength": "40 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 2500,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cardiac Schedule H product in source; Rx. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-086",
+    "name": "Envas 5",
+    "brand": "Envas",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Enalapril",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 4000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Enalapril maleate in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-087",
+    "name": "Met XL 25",
+    "brand": "Met XL",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Metoprolol Succinate",
+        "strength": "25 mg"
+      }
+    ],
+    "dosage_form": "extended-release tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 9000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cardiac Schedule H product in source; Rx. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-088",
+    "name": "Metolar-XR 25",
+    "brand": "Metolar-XR",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Metoprolol Succinate",
+        "strength": "25 mg"
+      }
+    ],
+    "dosage_form": "extended-release tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 7500,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Cardiac Schedule H product in source; Rx. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-089",
+    "name": "Zyloric 100",
+    "brand": "Zyloric",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Allopurinol",
+        "strength": "100 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Gout",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Allopurinol in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-090",
+    "name": "Thyronorm 50",
+    "brand": "Thyronorm",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Levothyroxine",
+        "strength": "50 mcg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "120 tablets",
+    "price_paise": 19000,
+    "price_type": "test",
+    "category": "Thyroid",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Levothyroxine Schedule H example in sources. Test price; packs differ."
+  },
+  {
+    "sku": "MED-091",
+    "name": "Eltroxin 50",
+    "brand": "Eltroxin",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Levothyroxine",
+        "strength": "50 mcg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "100 tablets",
+    "price_paise": 16000,
+    "price_type": "test",
+    "category": "Thyroid",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Levothyroxine Schedule H example in sources. Test price; packs differ."
+  },
+  {
+    "sku": "MED-092",
+    "name": "Ecosprin 75",
+    "brand": "Ecosprin",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Aspirin",
+        "strength": "75 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "14 tablets",
+    "price_paise": 1200,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "none/OTC",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Aspirin not found in H list checked, but low-dose antiplatelet marked Rx conservatively for MVP. Test price."
+  },
+  {
+    "sku": "MED-093",
+    "name": "Clopilet 75",
+    "brand": "Clopilet",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Clopidogrel",
+        "strength": "75 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 11000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Clopidogrel bisulphate in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-094",
+    "name": "Deplatt 75",
+    "brand": "Deplatt",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Clopidogrel",
+        "strength": "75 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 9000,
+    "price_type": "test",
+    "category": "Blood pressure & heart",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Clopidogrel bisulphate in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-095",
+    "name": "Asthalin 100 mcg Inhaler",
+    "brand": "Asthalin",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Salbutamol",
+        "strength": "100 mcg"
+      }
+    ],
+    "dosage_form": "inhaler",
+    "pack_size": "200 metered doses",
+    "price_paise": 16000,
+    "price_type": "test",
+    "category": "Asthma",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Salbutamol sulphate in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-096",
+    "name": "Foracort 200 Inhaler",
+    "brand": "Foracort",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Budesonide",
+        "strength": "200 mcg"
+      },
+      {
+        "salt": "Formoterol",
+        "strength": "6 mcg"
+      }
+    ],
+    "dosage_form": "inhaler",
+    "pack_size": "120 metered doses",
+    "price_paise": 45000,
+    "price_type": "test",
+    "category": "Asthma",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Budesonide/corticosteroid in Schedule H. Test price."
+  },
+  {
+    "sku": "MED-097",
+    "name": "Wysolone 5",
+    "brand": "Wysolone",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Prednisolone",
+        "strength": "5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 3000,
+    "price_type": "test",
+    "category": "Steroids",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Corticosteroids class entry in Schedule H. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-098",
+    "name": "Manforce 100",
+    "brand": "Manforce",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Sildenafil",
+        "strength": "100 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 25000,
+    "price_type": "test",
+    "category": "Men's health",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Sildenafil Schedule H example in sources. Seed pack. Test price."
+  },
+  {
+    "sku": "MED-099",
+    "name": "i-Pill 1.5 mg",
+    "brand": "i-Pill",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Levonorgestrel",
+        "strength": "1.5 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "1 tablet",
+    "price_paise": 11000,
+    "price_type": "test",
+    "category": "Contraception",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Progestational substances in Schedule H; emergency contraception marked Rx conservatively for MVP. Test price."
+  },
+  {
+    "sku": "MED-100",
+    "name": "Restyl 0.25",
+    "brand": "Restyl",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Alprazolam",
+        "strength": "0.25 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "10 tablets",
+    "price_paise": 0,
+    "price_type": "test",
+    "category": "Blocked - controlled",
+    "schedule": "H1",
+    "prescription_required": true,
+    "blocked": true,
+    "blocked_reason": "Schedule H1 benzodiazepine; blocked in MVP, never orderable.",
+    "source_note": "Schedule H1 benzodiazepine; blocked in MVP, never orderable. Test price 0 because not orderable."
+  },
+  {
+    "sku": "MED-101",
+    "name": "Ketamine Hydrochloride 50 mg/ml Injection (Generic)",
+    "brand": "Generic",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ketamine Hydrochloride",
+        "strength": "50 mg/ml"
+      }
+    ],
+    "dosage_form": "injection",
+    "pack_size": "2 ml ampoule",
+    "price_paise": 0,
+    "price_type": "test",
+    "category": "Blocked - controlled",
+    "schedule": "X",
+    "prescription_required": true,
+    "blocked": true,
+    "blocked_reason": "Schedule X; blocked in MVP, never orderable.",
+    "source_note": "Schedule X; blocked in MVP, never orderable. Test price 0 because not orderable."
+  },
+  {
+    "sku": "MED-102",
+    "name": "Codeine Cough Syrup (Generic)",
+    "brand": "Generic",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Codeine Phosphate",
+        "strength": "10 mg/5 ml"
+      },
+      {
+        "salt": "Chlorpheniramine",
+        "strength": "4 mg/5 ml"
+      }
+    ],
+    "dosage_form": "syrup",
+    "pack_size": "100 ml",
+    "price_paise": 0,
+    "price_type": "test",
+    "category": "Blocked - controlled",
+    "schedule": "H1",
+    "prescription_required": true,
+    "blocked": true,
+    "blocked_reason": "Codeine in Schedule H1; blocked in MVP, never orderable. Composition from tender listing.",
+    "source_note": "Codeine in Schedule H1; blocked in MVP, never orderable. Composition from tender listing. Test price 0 because not orderable."
+  },
+  {
+    "sku": "COM-001",
+    "name": "Adhesive Bandages (Plasters)",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Unmedicated adhesive plasters",
+    "dosage_form": "bandage",
+    "pack_size": "20 strips",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-002",
+    "name": "Sterile Gauze Swabs",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Sterile gauze swabs",
+    "dosage_form": "gauze swabs",
+    "pack_size": "10 swabs",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-003",
+    "name": "Absorbent Cotton Wool",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Absorbent cotton",
+    "dosage_form": "cotton wool",
+    "pack_size": "100 g",
+    "price_paise": 7000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-004",
+    "name": "Crepe Bandage",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Elastic crepe bandage",
+    "dosage_form": "bandage",
+    "pack_size": "1 roll",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-005",
+    "name": "Surgical Tape (Microporous)",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Adhesive surgical tape",
+    "dosage_form": "tape",
+    "pack_size": "1 roll",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-006",
+    "name": "Roller Gauze Bandage",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Gauze roller bandage",
+    "dosage_form": "bandage",
+    "pack_size": "1 roll",
+    "price_paise": 5000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-007",
+    "name": "Triangular Bandage",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Triangular bandage",
+    "dosage_form": "bandage",
+    "pack_size": "1 piece",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-008",
+    "name": "Cotton Buds",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Cotton tips",
+    "dosage_form": "cotton buds",
+    "pack_size": "100 pieces",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-009",
+    "name": "Alcohol Swabs",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Alcohol swabs; strength as per pack",
+    "dosage_form": "swabs",
+    "pack_size": "50 swabs",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-010",
+    "name": "Disposable Examination Gloves",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Material as per pack",
+    "dosage_form": "gloves",
+    "pack_size": "50 pieces",
+    "price_paise": 25000,
+    "price_type": "test",
+    "category": "Daily Essentials",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-011",
+    "name": "Face Masks",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Type as per pack; no N95 claim unless certified",
+    "dosage_form": "masks",
+    "pack_size": "50 pieces",
+    "price_paise": 15000,
+    "price_type": "test",
+    "category": "Daily Essentials",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-012",
+    "name": "Digital Clinical Thermometer",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Digital thermometer",
+    "dosage_form": "device",
+    "pack_size": "1 piece",
+    "price_paise": 25000,
+    "price_type": "test",
+    "category": "Health Devices",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-013",
+    "name": "Digital Blood Pressure Monitor",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Model as per pack",
+    "dosage_form": "device",
+    "pack_size": "1 piece",
+    "price_paise": 180000,
+    "price_type": "test",
+    "category": "Health Devices",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-014",
+    "name": "Pulse Oximeter",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Model as per pack",
+    "dosage_form": "device",
+    "pack_size": "1 piece",
+    "price_paise": 120000,
+    "price_type": "test",
+    "category": "Health Devices",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-015",
+    "name": "Glucometer (Meter Only)",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Strips are model-specific",
+    "dosage_form": "device",
+    "pack_size": "1 piece",
+    "price_paise": 90000,
+    "price_type": "test",
+    "category": "Health Devices",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-016",
+    "name": "Blood Glucose Test Strips",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Write your exact meter model in order notes; pharmacy confirms model",
+    "dosage_form": "test strips",
+    "pack_size": "25 strips",
+    "price_paise": 70000,
+    "price_type": "test",
+    "category": "Health Devices",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-017",
+    "name": "Lancets",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Gauge as per pack",
+    "dosage_form": "lancets",
+    "pack_size": "50 pieces",
+    "price_paise": 15000,
+    "price_type": "test",
+    "category": "Health Devices",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-018",
+    "name": "Urine Pregnancy Test Kit",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Licensed pack; follow pack instructions",
+    "dosage_form": "test kit",
+    "pack_size": "1 test",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-019",
+    "name": "Condoms",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Material as per pack",
+    "dosage_form": "condoms",
+    "pack_size": "10 pieces",
+    "price_paise": 15000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-020",
+    "name": "Nebuliser Machine (No Medicine)",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Machine only; nebuliser medicines are separate",
+    "dosage_form": "device",
+    "pack_size": "1 piece",
+    "price_paise": 180000,
+    "price_type": "test",
+    "category": "Health Devices",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-021",
+    "name": "Reusable Hot and Cold Gel Pack",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Drug-free reusable gel pack",
+    "dosage_form": "gel pack",
+    "pack_size": "1 piece",
+    "price_paise": 25000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-022",
+    "name": "Hot Water Bag",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Follow scald warning on pack",
+    "dosage_form": "hot water bag",
+    "pack_size": "1 piece",
+    "price_paise": 25000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-023",
+    "name": "Elastic Knee Support",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Write size in order notes",
+    "dosage_form": "support",
+    "pack_size": "1 pair",
+    "price_paise": 30000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-024",
+    "name": "Elastic Ankle Support",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Write size in order notes",
+    "dosage_form": "support",
+    "pack_size": "1 piece",
+    "price_paise": 20000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-025",
+    "name": "Wrist Support",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Write size and side in order notes",
+    "dosage_form": "support",
+    "pack_size": "1 piece",
+    "price_paise": 20000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-026",
+    "name": "Sanitary Napkins",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "sanitary napkins",
+    "pack_size": "10 pieces",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-027",
+    "name": "Panty Liners",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "panty liners",
+    "pack_size": "20 pieces",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-028",
+    "name": "Maternity Pads",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "maternity pads",
+    "pack_size": "10 pieces",
+    "price_paise": 20000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-029",
+    "name": "Disposable Baby Diapers",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Write baby size in order notes",
+    "dosage_form": "diapers",
+    "pack_size": "20 pieces",
+    "price_paise": 40000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-030",
+    "name": "Reusable Sanitary Pads",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "sanitary pads",
+    "pack_size": "3 pieces",
+    "price_paise": 30000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-031",
+    "name": "Sanitizing Wipes",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Active as per pack",
+    "dosage_form": "wipes",
+    "pack_size": "20 wipes",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Daily Essentials",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-032",
+    "name": "Vicks VapoRub",
+    "brand": "Vicks",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Camphor",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Menthol (Pudinah)",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Eucalyptus Oil",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Turpentine Oil",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "balm",
+    "pack_size": "25 ml",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Cold & Cough",
+    "schedule": "ayurvedic",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-033",
+    "name": "Vicks Inhaler Lavender",
+    "brand": "Vicks",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Pudinah",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Nilgiri Tel",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Camphor",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "nasal inhaler",
+    "pack_size": "0.5 ml",
+    "price_paise": 7000,
+    "price_type": "test",
+    "category": "Cold & Cough",
+    "schedule": "ayurvedic",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-034",
+    "name": "Vicks Cough Drops Double Power",
+    "brand": "Vicks",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Menthol",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Camphor",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Eucalyptus Oil",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "lozenges",
+    "pack_size": "25 drops",
+    "price_paise": 5000,
+    "price_type": "test",
+    "category": "Cold & Cough",
+    "schedule": "ayurvedic",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-035",
+    "name": "Karvol Plus Inhalation Capsules",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Camphor",
+        "strength": "25 mg"
+      },
+      {
+        "salt": "Chlorothymol",
+        "strength": "5 mg"
+      },
+      {
+        "salt": "Eucalyptus Oil",
+        "strength": "125 mg"
+      },
+      {
+        "salt": "Menthol",
+        "strength": "55 mg"
+      },
+      {
+        "salt": "Terpineol",
+        "strength": "120 mg"
+      }
+    ],
+    "dosage_form": "inhalation capsules",
+    "pack_size": "10 capsules",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "Cold & Cough",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price. Inhalation only, not to swallow."
+  },
+  {
+    "sku": "COM-036",
+    "name": "Zandu Balm",
+    "brand": "Zandu",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Menthol",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Eucalyptus Oil",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Gaultheria Oil",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Camphor",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "balm",
+    "pack_size": "25 ml",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "ayurvedic",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-037",
+    "name": "Amrutanjan Aromatic Balm",
+    "brand": "Amrutanjan",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Pudina Ka Phool",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Karpoor",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Gandhapura Tel",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Nilgiri Tel",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "balm",
+    "pack_size": "8 ml",
+    "price_paise": 5000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "ayurvedic",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-038",
+    "name": "Iodex Fast Relief Balm",
+    "brand": "Iodex",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Wintergreen Oil",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Menthol",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Turpentine Oil",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Eucalyptus Oil",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "balm",
+    "pack_size": "16 g",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "ayurvedic",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-039",
+    "name": "Moov Pain Relief Specialist Ointment (Ayurvedic)",
+    "brand": "Moov",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Wintergreen Oil",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Pudina",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Turpentine Oil",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Nilgiri Tel",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "ointment",
+    "pack_size": "50 g",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "ayurvedic",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price. Ayurvedic ointment only; diclofenac Moov spray is separate and prescription-required."
+  },
+  {
+    "sku": "COM-040",
+    "name": "Dettol Antiseptic Liquid",
+    "brand": "Dettol",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Chloroxylenol",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "liquid",
+    "pack_size": "125 ml",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-041",
+    "name": "Savlon Antiseptic Liquid",
+    "brand": "Savlon",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Cetrimide",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Chlorhexidine Gluconate",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "liquid",
+    "pack_size": "100 ml",
+    "price_paise": 7000,
+    "price_type": "test",
+    "category": "First Aid",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-042",
+    "name": "Nasoclear Saline Nasal Spray",
+    "brand": "Nasoclear",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Sodium Chloride",
+        "strength": "0.65 %"
+      }
+    ],
+    "dosage_form": "nasal spray",
+    "pack_size": "20 ml",
+    "price_paise": 7000,
+    "price_type": "test",
+    "category": "Cold & Cough",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-043",
+    "name": "Eno Fruit Salt",
+    "brand": "Eno",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Sodium Bicarbonate",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Citric Acid",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Sodium Carbonate",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "powder",
+    "pack_size": "100 g",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-044",
+    "name": "Digene Chewable Antacid Tablets",
+    "brand": "Digene",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Dried Aluminium Hydroxide Gel",
+        "strength": "300 mg"
+      },
+      {
+        "salt": "Magnesium Aluminium Silicate Hydrate",
+        "strength": "50 mg"
+      },
+      {
+        "salt": "Magnesium Hydroxide",
+        "strength": "25 mg"
+      },
+      {
+        "salt": "Simethicone",
+        "strength": "25 mg"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "15 tablets",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-045",
+    "name": "Dabur Hajmola Regular",
+    "brand": "Dabur",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Ayurvedic Herbs and Edible Salts",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "tablet",
+    "pack_size": "120 tablets",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "ayurvedic",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-046",
+    "name": "Glucon-D Plain Glucose Powder",
+    "brand": "Glucon-D",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Glucose",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Vitamin D2",
+        "strength": "as per label"
+      },
+      {
+        "salt": "Calcium",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "powder",
+    "pack_size": "500 g",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Daily Essentials",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price. Not ORS."
+  },
+  {
+    "sku": "COM-047",
+    "name": "WHO Formula ORS Sachets (Generic)",
+    "brand": "Generic",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Glucose",
+        "strength": "13.5 g"
+      },
+      {
+        "salt": "Sodium Chloride",
+        "strength": "2.6 g"
+      },
+      {
+        "salt": "Potassium Chloride",
+        "strength": "1.5 g"
+      },
+      {
+        "salt": "Sodium Citrate",
+        "strength": "2.9 g"
+      }
+    ],
+    "dosage_form": "powder",
+    "pack_size": "5 sachets",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Digestive & ORS",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "COM-048",
+    "name": "Alcohol-Based Hand Sanitizer",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Alcohol",
+        "strength": "as per label"
+      }
+    ],
+    "dosage_form": "liquid",
+    "pack_size": "200 ml",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Daily Essentials",
+    "schedule": "none/OTC",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common no-prescription addition 2026-12-11; sources in docs/MEDICINE_LIBRARY.md. Pharmacist verify pack/licence. Test price."
+  },
+  {
+    "sku": "MED-103",
+    "name": "Volini Pain Relief Spray",
+    "brand": "Volini",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Diclofenac Diethylamine",
+        "strength": "1.16 %"
+      },
+      {
+        "salt": "Methyl Salicylate",
+        "strength": "10 %"
+      },
+      {
+        "salt": "Menthol",
+        "strength": "5 %"
+      },
+      {
+        "salt": "Linseed Oil",
+        "strength": "3 %"
+      }
+    ],
+    "dosage_form": "spray",
+    "pack_size": "1 spray",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Diclofenac topical. Diclofenac is named in Schedule H sources; current topical classification unverified from primary sources, so prescription-required in this MVP until a pharmacist checks current Drugs Rules/Gazette and pack label. Test price."
+  },
+  {
+    "sku": "MED-104",
+    "name": "Volini Pain Relief Gel",
+    "brand": "Volini",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Diclofenac Diethylamine",
+        "strength": "1.16 %"
+      },
+      {
+        "salt": "Methyl Salicylate",
+        "strength": "10 %"
+      },
+      {
+        "salt": "Menthol",
+        "strength": "5 %"
+      },
+      {
+        "salt": "Linseed Oil",
+        "strength": "3 %"
+      }
+    ],
+    "dosage_form": "gel",
+    "pack_size": "1 tube",
+    "price_paise": 15000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Diclofenac topical. Diclofenac is named in Schedule H sources; current topical classification unverified from primary sources, so prescription-required in this MVP until a pharmacist checks current Drugs Rules/Gazette and pack label. Test price."
+  },
+  {
+    "sku": "MED-105",
+    "name": "Moov Strong Diclofenac Pain Relief Spray",
+    "brand": "Moov",
+    "manufacturer": "",
+    "composition": [
+      {
+        "salt": "Diclofenac Diethylamine",
+        "strength": "1.16 %"
+      }
+    ],
+    "dosage_form": "spray",
+    "pack_size": "1 spray",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Pain Relief",
+    "schedule": "H",
+    "prescription_required": true,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Diclofenac topical. Diclofenac is named in Schedule H sources; current topical classification unverified from primary sources, so prescription-required in this MVP until a pharmacist checks current Drugs Rules/Gazette and pack label. Test price."
+  },
+  {
+    "sku": "COM-049",
+    "name": "Tampons",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Absorbency as per pack; follow pack instructions",
+    "dosage_form": "tampons",
+    "pack_size": "10 pieces",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-050",
+    "name": "Menstrual Cup",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Write size in order notes; follow pack instructions",
+    "dosage_form": "menstrual cup",
+    "pack_size": "1 piece",
+    "price_paise": 40000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-051",
+    "name": "Disposable Period Panties",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Write size in order notes",
+    "dosage_form": "period panties",
+    "pack_size": "5 pieces",
+    "price_paise": 25000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-052",
+    "name": "Intimate Wash",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "External use; follow pack instructions",
+    "dosage_form": "intimate wash",
+    "pack_size": "100 ml",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-053",
+    "name": "Nursing Breast Pads",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "breast pads",
+    "pack_size": "12 pieces",
+    "price_paise": 20000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-054",
+    "name": "Moisturising Cream",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "cream",
+    "pack_size": "100 g",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-055",
+    "name": "Cold Cream",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "cream",
+    "pack_size": "100 g",
+    "price_paise": 15000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-056",
+    "name": "Body Lotion",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "lotion",
+    "pack_size": "200 ml",
+    "price_paise": 22000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-057",
+    "name": "Sunscreen Lotion",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "SPF and directions as per pack",
+    "dosage_form": "sunscreen lotion",
+    "pack_size": "50 g",
+    "price_paise": 25000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-058",
+    "name": "Face Wash",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "face wash",
+    "pack_size": "100 ml",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-059",
+    "name": "Lip Balm",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Flavour or shade as per pack",
+    "dosage_form": "lip balm",
+    "pack_size": "4.5 g",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-060",
+    "name": "Petroleum Jelly",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "petroleum jelly",
+    "pack_size": "100 g",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-061",
+    "name": "Cosmetic Glycerin",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Cosmetic use; as per pack",
+    "dosage_form": "glycerin",
+    "pack_size": "100 ml",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-062",
+    "name": "Rose Water",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Cosmetic use; as per pack",
+    "dosage_form": "rose water",
+    "pack_size": "100 ml",
+    "price_paise": 9000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-063",
+    "name": "Cotton Pads",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Cosmetic cotton pads",
+    "dosage_form": "cotton pads",
+    "pack_size": "50 pieces",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-064",
+    "name": "Bathing Soap",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "soap",
+    "pack_size": "100 g",
+    "price_paise": 5000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-065",
+    "name": "Body Wash",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "body wash",
+    "pack_size": "250 ml",
+    "price_paise": 22000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-066",
+    "name": "Shampoo",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "shampoo",
+    "pack_size": "180 ml",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-067",
+    "name": "Hair Conditioner",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "conditioner",
+    "pack_size": "180 ml",
+    "price_paise": 20000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-068",
+    "name": "Hair Oil",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "hair oil",
+    "pack_size": "200 ml",
+    "price_paise": 15000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-069",
+    "name": "Talcum Powder",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Fragrance as per pack",
+    "dosage_form": "talcum powder",
+    "pack_size": "100 g",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-070",
+    "name": "Deodorant Spray",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Fragrance as per pack; follow pack warnings",
+    "dosage_form": "deodorant spray",
+    "pack_size": "150 ml",
+    "price_paise": 22000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-071",
+    "name": "Liquid Hand Wash",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "hand wash",
+    "pack_size": "250 ml",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Daily Essentials",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-072",
+    "name": "Toothpaste",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "toothpaste",
+    "pack_size": "150 g",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-073",
+    "name": "Toothbrush",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Bristle type as per pack",
+    "dosage_form": "toothbrush",
+    "pack_size": "1 piece",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-074",
+    "name": "Mouthwash",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Follow pack instructions",
+    "dosage_form": "mouthwash",
+    "pack_size": "250 ml",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-075",
+    "name": "Dental Floss",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "dental floss",
+    "pack_size": "50 m",
+    "price_paise": 15000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-076",
+    "name": "Tongue Cleaner",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Material as per pack",
+    "dosage_form": "tongue cleaner",
+    "pack_size": "1 piece",
+    "price_paise": 6000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-077",
+    "name": "Shaving Cream",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "shaving cream",
+    "pack_size": "100 g",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-078",
+    "name": "Disposable Razors",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "razors",
+    "pack_size": "3 pieces",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-079",
+    "name": "After-Shave Lotion",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Variant as per pack",
+    "dosage_form": "after-shave lotion",
+    "pack_size": "100 ml",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-080",
+    "name": "Nail Cutter",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "nail cutter",
+    "pack_size": "1 piece",
+    "price_paise": 8000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-081",
+    "name": "Hair Comb",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "comb",
+    "pack_size": "1 piece",
+    "price_paise": 7000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-082",
+    "name": "Hair Removal Cream",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Follow pack instructions and patch-test guidance",
+    "dosage_form": "hair removal cream",
+    "pack_size": "50 g",
+    "price_paise": 12000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-083",
+    "name": "Facial Tissues",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "tissues",
+    "pack_size": "100 pulls",
+    "price_paise": 10000,
+    "price_type": "test",
+    "category": "Daily Essentials",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-084",
+    "name": "Adult Diapers",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Write size in order notes",
+    "dosage_form": "adult diapers",
+    "pack_size": "10 pieces",
+    "price_paise": 55000,
+    "price_type": "test",
+    "category": "Personal Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-085",
+    "name": "Disposable Underpads",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Size as per pack",
+    "dosage_form": "underpads",
+    "pack_size": "10 pieces",
+    "price_paise": 35000,
+    "price_type": "test",
+    "category": "Daily Essentials",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-086",
+    "name": "Baby Lotion",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Age guidance as per pack",
+    "dosage_form": "baby lotion",
+    "pack_size": "200 ml",
+    "price_paise": 22000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-087",
+    "name": "Baby Shampoo",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Age guidance as per pack",
+    "dosage_form": "baby shampoo",
+    "pack_size": "200 ml",
+    "price_paise": 20000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-088",
+    "name": "Baby Soap",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Age guidance as per pack",
+    "dosage_form": "baby soap",
+    "pack_size": "75 g",
+    "price_paise": 7000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-089",
+    "name": "Baby Oil",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Age guidance as per pack",
+    "dosage_form": "baby oil",
+    "pack_size": "200 ml",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-090",
+    "name": "Baby Wipes",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "As per pack",
+    "dosage_form": "baby wipes",
+    "pack_size": "72 wipes",
+    "price_paise": 18000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  },
+  {
+    "sku": "COM-091",
+    "name": "Baby Feeding Bottle",
+    "brand": "",
+    "manufacturer": "",
+    "composition": [],
+    "description": "Material and teat size as per pack",
+    "dosage_form": "feeding bottle",
+    "pack_size": "250 ml",
+    "price_paise": 25000,
+    "price_type": "test",
+    "category": "Baby & Mother Care",
+    "schedule": "non-drug",
+    "prescription_required": false,
+    "blocked": false,
+    "blocked_reason": "",
+    "source_note": "Common neighbourhood chemist essential added 2026-12-12; generic item, exact brand and pack as supplied by the pharmacy. Test price, not MRP; verify pack and price before launch."
+  }
+]
