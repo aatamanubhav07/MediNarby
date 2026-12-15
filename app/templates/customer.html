@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% block title %}MediNearby - Order medicines in Rohtak{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-art" aria-hidden="true"><span class="hero-cross c1"></span><span class="hero-cross c2"></span><span class="hero-cross c3"></span><span class="hero-pill"></span><span class="hero-ring"></span></div>
+  <div class="hero-copy">
+    <p class="hero-eyebrow"><span class="pulse-dot"></span> Delivering in Rohtak &middot; about 40 minutes</p>
+    <h1>Medicines at your door,<br><em>in about 40 minutes.</em></h1>
+    <p id="pharmacy-line" class="hero-sub">Loading pharmacy details...</p>
+    <div class="search-shell">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <input id="search" type="search" placeholder="Search medicines &amp; essentials..." aria-label="Search medicines">
+    </div>
+    <div class="hero-points">
+      <span><b>About 40 min</b> delivery</span><span><b>FREE</b> first order</span><span><b>Pharmacist</b> checked</span>
+    </div>
+  </div>
+</section>
+
+<section class="care-strip" aria-label="How MediNearby works">
+  <div><span class="care-icon"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><path d="M12 7v6M9 10h6"/></svg></span><p><strong>Real local chemists</strong><small>Your order goes to linked pharmacies near you</small></p></div>
+  <div><span class="care-icon"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 3 8 7 10 4-2 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><p><strong>Prescription safe</strong><small>A pharmacist verifies before a rider is called</small></p></div>
+  <div><span class="care-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><p><strong>Simple delivery</strong><small>Rs. 20 &middot; FREE first order and at Rs. 200+</small></p></div>
+</section>
+
+<section class="shop-categories" id="shop-categories" hidden>
+  <p class="section-kicker">Browse</p>
+  <div class="section-head"><h2>Shop by category</h2></div>
+  <div id="category-tiles" class="category-tiles"></div>
+</section>
+
+<section class="catalog" id="catalog">
+  <p class="section-kicker">Step 1 &middot; Choose your medicines</p>
+  <div class="section-head"><h2>Medicine library</h2><p id="library-count" class="count-pill"></p></div>
+  <p class="library-note">Tap any item to see its full details first &mdash; <strong>Add to Cart is on the item's own page</strong>, so nothing is added by accident. Pilot library with <strong>TEST prices</strong>, not every medicine in India. Your order is sent to all linked pharmacies; the first one with your items accepts it at the price shown.</p>
+  <div class="rx-guide">
+    <p><span class="rx-badge otc">No prescription needed</span> Order straight away &mdash; no upload.</p>
+    <p><span class="rx-badge rx">Prescription required</span> Upload a clear photo of the paper prescription at checkout; the accepting pharmacist verifies it before a rider is called.</p>
+  </div>
+  <div id="category-chips" class="chips" aria-label="Medicine categories"></div>
+  <div class="filters">
+    <select id="category" aria-label="Category"><option value="">All categories</option></select>
+    <select id="rx-filter" aria-label="Prescription filter">
+      <option value="">All medicines</option>
+      <option value="not_required">No prescription needed</option>
+      <option value="required">Prescription required</option>
+    </select>
+  </div>
+  <div id="products" class="product-grid" aria-live="polite" aria-busy="true"></div>
+</section>
+
+  <section class="card checkout" id="checkout">
+    <p class="section-kicker">Step 2 &middot; Delivery details</p>
+    <h2>Your order</h2>
+    <div id="cart"><p class="muted">Your cart is empty. Tap an item above to see its details, then add it to your cart.</p></div>
+    <form id="checkout-form" novalidate>
+      <label>Full name <input name="name" required autocomplete="name" maxlength="80" value="{{ user['display_name'] }}"></label>
+      <label>Mobile number <input name="phone" required readonly value="{{ user['mobile'] }}">
+        <small class="muted">Your account number - delivery offers follow your account.</small></label>
+      <label>Delivery address <textarea name="address" required rows="2" maxlength="300" placeholder="House, street, area, landmark"></textarea></label>
+      <label>Notes for the pharmacy (optional) <input name="notes" maxlength="300"></label>
+
+      <div class="map-head">
+        <strong>Delivery location (optional)</strong>
+        <button type="button" id="use-location" class="btn btn-ghost btn-small">Use my location</button>
+      </div>
+      <div id="map" class="map" aria-label="Delivery location map"></div>
+      <p id="location-status" class="muted small">Optional: your complete address above is enough to order. A map pin only helps the rider find you faster.</p>
+
+      <fieldset class="scheduled">
+        <legend>📋 Prescription Option ( Scheduled Meds)</legend>
+        <p id="rx-status" class="muted small">No prescription medicine in your cart - no upload needed.</p>
+        <div id="rx-fields" hidden>
+          <label>Patient name (exactly as on the prescription)
+            <input name="patient_name" maxlength="80"></label>
+          <label>Prescription photo (clear phone-camera photo, JPEG/PNG/WebP, max 8 MB)
+            <input id="prescription-file" type="file" accept="image/jpeg,image/png,image/webp"></label>
+          <label class="check"><input id="rx-consent" type="checkbox">
+            I agree that MediNearby and the accepting pharmacy may check this
+            prescription, including automated checking where enabled.</label>
+          <p class="muted small" id="scanner-note"></p>
+        </div>
+        <label class="check"><input id="scheduled-toggle" type="checkbox">
+          This is a scheduled / repeat medicine</label>
+        <div id="scheduled-fields" hidden>
+          <label>Repeat every (days) <input name="repeat_every_days" type="number" min="1" max="365" placeholder="30"></label>
+          <label>Next date <input name="next_date" type="date"></label>
+          <p class="muted small">This saves a reminder/request only - nothing is
+            sent automatically. Each repeat needs a valid prescription and a
+            pharmacist check.</p>
+        </div>
+      </fieldset>
+
+      <fieldset class="payment-choice">
+        <legend>Payment</legend>
+        <label class="payment-option">
+          <input type="radio" name="payment_method" value="pay_on_delivery" checked>
+          <span><strong>Pay on Delivery</strong>
+            <small>Pay when your medicine is delivered to you.</small></span>
+        </label>
+        <label class="payment-option">
+          <input type="radio" name="payment_method" value="demo_upi_qr">
+          <span><strong>Demo UPI QR</strong>
+            <small class="demo-label-inline">Demo payment - no real money will be charged</small>
+            <small>Shows a demo QR code so you can see how the payment step would
+              work. It cannot be paid, and no UPI app, UPI ID, PIN or card is
+              ever needed or asked for.</small></span>
+        </label>
+      </fieldset>
+
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <button id="place-order" class="btn btn-primary btn-block" type="submit" disabled>Place order - Pay on Delivery</button>
+      <p class="muted small">Real online payment is not part of this MVP. The demo
+        QR never charges any money.</p>
+    </form>
+  </section>
+
+  <section class="card demo-payment" id="demo-payment" hidden>
+    <img class="demo-payment-logo" src="{{ url_for('static', filename='icons/logo-horizontal.png') }}" alt="MediNearby">
+    <div id="demo-payment-body"></div>
+  </section>
+<div id="cart-bar" class="cart-bar" hidden>
+  <div><strong id="cart-bar-count"></strong><small id="cart-bar-total"></small></div>
+  <a href="#checkout" class="cart-bar-btn">Continue <span aria-hidden="true">&rarr;</span></a>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/customer.js') }}?v=11"></script>{% endblock %}
