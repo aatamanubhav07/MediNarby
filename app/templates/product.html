@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Item details - MediNearby{% endblock %}
+{% block content %}
+<div class="product-page" id="product-page" data-product-id="{{ product_id }}">
+  <a class="back-link" href="/"><span aria-hidden="true">&larr;</span> Back to medicines</a>
+  <div id="product-detail" aria-live="polite" aria-busy="true">
+    <div class="detail-skeleton" aria-hidden="true">
+      <div class="skeleton skeleton-media"></div>
+      <div class="skeleton skeleton-line short"></div>
+      <div class="skeleton skeleton-line"></div>
+      <div class="skeleton skeleton-line"></div>
+      <div class="skeleton skeleton-button"></div>
+    </div>
+    <p class="visually-hidden">Loading item details...</p>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/product.js') }}?v=11"></script>{% endblock %}
