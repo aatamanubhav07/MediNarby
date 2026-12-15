@@ -27,7 +27,7 @@ def create_app(overrides: dict | None = None) -> Flask:
         response.headers.setdefault("Referrer-Policy", "same-origin")
         if response.mimetype == "application/json":
             response.headers["Cache-Control"] = "no-store"
-        if request.path.startswith(("/pharmacy", "/rider", "/track/", "/orders")):
+        if request.path.startswith(("/pharmacy", "/rider", "/track/", "/orders", "/product/")):
             response.headers["X-Robots-Tag"] = "noindex, nofollow"
             response.headers["Cache-Control"] = "no-store, private"
         # CORS only for exact configured origins -- never wildcard, and
@@ -49,6 +49,7 @@ def create_app(overrides: dict | None = None) -> Flask:
     # does not even confirm the file exists.
     gated_scripts = {
         "/static/js/customer.js": "customer",
+        "/static/js/product.js": "customer",
         "/static/js/track.js": "customer",
         "/static/js/my_orders.js": "customer",
         "/static/js/pharmacy.js": "pharmacy",
