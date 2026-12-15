@@ -117,9 +117,9 @@ class AllFeaturesTest(unittest.TestCase):
 
     # -- library -------------------------------------------------------
     def test_catalog_counts_badges_search_and_blocked(self):
-        self.assertEqual(len(self.products), 153)
+        self.assertEqual(len(self.products), 196)
         self.assertEqual(sum(not p["prescription_required"]
-                             for p in self.products.values()), 65)
+                             for p in self.products.values()), 108)
         self.assertEqual(sum(p["prescription_required"] and not p["blocked"]
                              for p in self.products.values()), 85)
         self.assertEqual(sum(p["blocked"] for p in self.products.values()), 3)
@@ -379,7 +379,7 @@ class DeliveryDatabaseMigrationTest(unittest.TestCase):
             self.assertEqual(conn.execute(
                 "SELECT active FROM products WHERE sku='OTC-001'").fetchone()["active"], 0)
             self.assertEqual(conn.execute(
-                "SELECT COUNT(*) n FROM products WHERE active=1").fetchone()["n"], 153)
+                "SELECT COUNT(*) n FROM products WHERE active=1").fetchone()["n"], 196)
             conn.close()
             create_app({"database_path": path})  # second open is a no-op
 
