@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c263f">
+  <meta name="description" content="MediNearby - medicines from your neighbourhood chemist in Rohtak, delivered in about 40 minutes.">
+  <link rel="manifest" href="{{ url_for('static', filename='manifest.webmanifest') }}">
+  <link rel="icon" type="image/png" href="{{ url_for('static', filename='icons/favicon.png') }}">
+  <link rel="apple-touch-icon" href="{{ url_for('static', filename='icons/apple-touch-icon.png') }}">
+  {% block robots %}{% endblock %}
+  <title>{% block title %}MediNearby{% endblock %}</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}?v=11">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="{{ home_url|default('/') }}" aria-label="MediNearby home">
+        <img src="{{ url_for('static', filename='icons/logo-horizontal.png') }}" alt="MediNearby">
+      </a>
+      {% if user and user['role'] == 'customer' %}
+      <nav aria-label="MediNearby">
+        <a href="/">Order medicines</a>
+        <a id="cart-link" class="cart-link" href="/#checkout" aria-label="Cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.1 11.2a1.8 1.8 0 0 0 1.8 1.5h7.6a1.8 1.8 0 0 0 1.8-1.4L20 8H6"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17.5" cy="20" r="1.4"/></svg>
+          <span>Cart</span><span id="cart-count" class="cart-count" hidden></span>
+        </a>
+        <a href="/orders">My orders</a>
+        <span class="hi">Hi, {{ user['display_name'].split(' ')[0] }}</span>
+        <button id="header-logout" class="nav-logout" type="button">Log out</button>
+      </nav>
+      {% endif %}
+    </div>
+  </header>
+  <main class="container">{% block content %}{% endblock %}</main>
+  <footer class="footer">
+    <img class="footer-logo" src="{{ url_for('static', filename='icons/logo-horizontal.png') }}" alt="MediNearby">
+    <p>Rohtak pilot &middot; Medicine delivery from your neighbourhood chemist<br>
+    <span>Prescription medicines are checked by a pharmacist before delivery.</span></p>
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="{{ url_for('static', filename='js/common.js') }}?v=11"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
