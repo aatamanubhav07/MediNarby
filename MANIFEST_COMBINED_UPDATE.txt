@@ -1,0 +1,34 @@
+MediNearby combined update - CHANGED FILES ONLY (not complete code)
+Cache v11. 3-minute customer verification, pharmacy alerts On/Off, optional map pin, already-have-account, cleanup_old_zips.py, fix_duplicate_pharmacy.py (manual only, never auto-runs).
+No database/.env/secrets/uploads/caches/Firebase keys.
+
+README.md
+app/auth.py
+app/db.py
+app/orders.py
+app/push.py
+app/routes.py
+app/static/css/styles.css
+app/static/js/common.js
+app/static/js/customer.js
+app/static/js/login.js
+app/static/js/pharmacy.js
+app/static/js/rider.js
+app/static/js/track.js
+app/static/service-worker.js
+app/templates/base.html
+app/templates/customer.html
+app/templates/customer_login.html
+app/templates/my_orders.html
+app/templates/pharmacy.html
+app/templates/portal_login.html
+app/templates/product.html
+app/templates/rider.html
+app/templates/track.html
+app/verification.py
+cleanup_old_zips.py
+docs/VERIFICATION.md
+tests/test_combined_update.py
+tests/test_flow.py
+tests/test_verification.py
+fix_duplicate_pharmacy.py
