@@ -348,7 +348,8 @@ class MediNearbyTest(unittest.TestCase):
         no_pin = self.place_order(customer={
             "name": "Test Customer", "phone": "9876543210",
             "address": "House 1, Rohtak", "lat": None, "lng": None})
-        self.assertEqual(no_pin.status_code, 400)
+        self.assertEqual(no_pin.status_code, 201)  # pin optional now
+        self.assertIsNone(no_pin.get_json()["order"]["customer_location"])
 
     def test_auth_required_roles_and_shop_privacy(self):
         self.login_all()
