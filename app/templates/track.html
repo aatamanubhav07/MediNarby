@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block title %}Track your order - MediNearby{% endblock %}
+{% block content %}
+<section class="page-hero">
+  <h1 id="track-title">Your order</h1>
+  <p id="track-subtitle" class="muted">Loading live status...</p>
+</section>
+<p id="track-error" class="error" role="alert" hidden></p>
+<div id="scenario"></div>
+<div id="verify-alert" class="order-alert" role="alertdialog" aria-modal="true"
+     aria-label="Check your medicine" hidden></div>
+<div class="stack">
+  <div id="verification-box"></div>
+  <section class="card">
+    <h2>Live tracking</h2>
+    <ol id="timeline" class="timeline"></ol>
+    <div id="map" class="map map-tall" aria-label="Live delivery map"></div>
+    <p id="map-note" class="muted small"></p>
+  </section>
+  <section class="card" id="order-summary"></section>
+  <div id="cancel-box"></div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/track.js') }}?v=11"></script>{% endblock %}
