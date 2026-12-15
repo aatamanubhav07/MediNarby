@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block robots %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<section id="dashboard-view">
+  <div class="dash-head">
+    <div>
+      <h1>{{ heading }}</h1>
+      <p class="muted" id="who"></p>
+    </div>
+    <button id="logout" class="btn btn-ghost">Log out</button>
+  </div>
+  {% block dashboard_extra %}{% endblock %}
+  <p id="dash-error" class="error" role="alert" hidden></p>
+  <div id="orders" class="order-list"><p class="muted">Loading orders...</p></div>
+</section>
+{% endblock %}
