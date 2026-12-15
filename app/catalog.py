@@ -1,7 +1,8 @@
 """Medicine library: master names, classification and prices -- never stock.
 
-The bundled seed (``app/data/medicine_catalog.json``) has 153 researched
-items: 65 that need no prescription, 85 prescription-required and orderable,
+The bundled seed (``app/data/medicine_catalog.json``) has 196 items:
+108 that need no prescription (including 43 generic neighbourhood-chemist
+essentials added 2026-12-12), 85 prescription-required and orderable,
 and 3 blocked controlled items that can never be ordered. It is NOT every
 medicine in India, prices are TEST prices, and a registered pharmacist must
 verify classification, packs and prices before launch (docs/MEDICINE_LIBRARY.md).
@@ -76,10 +77,151 @@ def seed_catalog(conn) -> None:
     )
 
 
+# Product images, in precedence order (docs/PRODUCT_PHOTOS.md):
+#   1. a REAL photo of the pack, taken in MediNearby's own shop, at
+#      app/static/product-photos/<SKU>.jpg (or .webp / .jpeg), imported
+#      with add_product_photo.py -- never a retailer/manufacturer photo;
+#   2. the original local pack illustration (tools/make_pack_images.py),
+#      one per seeded SKU;
+#   3. a fallback illustration per shape kind for items added later.
+# No database column is involved: the stable SKU is the filename, so an
+# existing live database keeps working untouched and dropping a photo in
+# (then reloading the web app) is the whole update.
+PRODUCT_IMAGE_DIR = Path(__file__).resolve().parent / "static" / "products"
+PRODUCT_PHOTO_DIR = (Path(__file__).resolve().parent / "static"
+                     / "product-photos")
+# Deterministic order if more than one extension is ever present; the
+# import tool writes .jpg and removes the others for that SKU.
+PHOTO_EXTENSIONS = (".jpg", ".webp", ".jpeg")
+_SKU_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9_-]*\Z")
+_image_cache: tuple[int | None, frozenset] = (None, frozenset())
+
+# First match wins, so the specific forms come before the general ones
+# (lip balm before balm, talcum powder before powder, gel pack before gel).
+_IMAGE_KIND_RULES = (
+    (("nasal",), "nasal-spray"),
+    (("lip balm",), "lip-balm"),
+    (("gel pack", "hot water"), "first-aid"),
+    (("talcum", "talc"), "bottle"),
+    (("sunscreen",), "tube"),
+    (("inhaler",), "inhaler"),
+    (("injection", "vial", "ampoule"), "vial"),
+    (("capsule",), "capsule"),
+    (("tablet", "lozenge", "caplet"), "tablet"),
+    (("spray", "aerosol"), "spray"),
+    (("tube", "cream", "ointment", "gel", "toothpaste", "face wash"), "tube"),
+    (("balm", "jar", "petroleum jelly"), "jar"),
+    (("powder", "sachet", "granule"), "sachet"),
+    (("device", "test", "thermometer", "monitor", "oximeter", "meter",
+      "lancet", "strip"), "device"),
+    (("soap",), "soap"),
+    (("toothbrush", "razor", "nail", "comb", "tongue", "floss",
+      "menstrual cup"), "card"),
+    (("pad", "napkin", "liner", "diaper", "wipe", "tissue", "underpad",
+      "period", "tampon"), "soft-pack"),
+    (("bandage", "gauze", "cotton", "tape", "swab", "glove", "mask",
+      "support"), "first-aid"),
+    (("lotion", "shampoo", "conditioner", "body wash", "hand wash"),
+     "pump-bottle"),
+    (("bottle", "syrup", "suspension", "solution", "liquid", "drops",
+      "oil", "mouthwash", "wash", "water", "glycerin"), "bottle"),
+)
+
+
+def product_image_kind(dosage_form: str) -> str:
+    """Pack-illustration shape kind for a dosage form (fallback routing)."""
+    form = str(dosage_form or "").lower()
+    for words, kind in _IMAGE_KIND_RULES:
+        if any(w in form for w in words):
+            return kind
+    return "pack"
+
+
+def _product_image_files() -> frozenset:
+    """Directory listing, cached until the directory itself changes."""
+    global _image_cache
+    try:
+        mtime = PRODUCT_IMAGE_DIR.stat().st_mtime_ns
+    except OSError:
+        return frozenset()
+    if _image_cache[0] != mtime:
+        _image_cache = (mtime, frozenset(
+            p.name for p in PRODUCT_IMAGE_DIR.iterdir() if p.is_file()))
+    return _image_cache[1]
+
+
+def real_photo_path(sku: str) -> Path | None:
+    """The SKU's real shop photo on disk, or None.
+
+    The specific files are stat'ed per lookup rather than served from a
+    directory listing cached on the directory's mtime: replacing a photo
+    in place does not change its directory's mtime, and a few stats per
+    product is nothing at this catalog's size, PythonAnywhere included.
+    The SKU pattern also keeps a crafted SKU from escaping the folder.
+    """
+    if not _SKU_RE.match(str(sku or "")):
+        return None
+    for extension in PHOTO_EXTENSIONS:
+        path = PRODUCT_PHOTO_DIR / f"{sku}{extension}"
+        try:
+            if path.is_file() and path.stat().st_size:
+                return path
+        except OSError:
+            continue
+    return None
+
+
+def product_image_info(sku: str, dosage_form: str, name: str,
+                       blocked: bool = False) -> dict:
+    """{image_url, image_alt, image_kind} for one product.
+
+    A real shop photo wins over the illustration everywhere this is
+    serialised (home cards, the dedicated page, cart/checkout and
+    same-salt alternatives all read the same fields). Blocked controlled
+    items never get a real pack photo, even if a file is dropped in by
+    hand -- they stay an illustration of an item that cannot be ordered.
+
+    The photo URL carries ?v=<mtime>-<size>, so replacing a photo busts
+    browser and phone caches without any manual version bump, while an
+    unchanged photo keeps a stable, cacheable URL.
+    """
+    photo = None if blocked else real_photo_path(sku)
+    if photo is not None:
+        try:
+            stat = photo.stat()
+        except OSError:
+            photo = None
+        else:
+            return {
+                "image_url": (f"/static/product-photos/{photo.name}"
+                              f"?v={stat.st_mtime_ns}-{stat.st_size}"),
+                "image_alt": f"Photo of the {name} pack",
+                "image_kind": "real_photo",
+            }
+    files = _product_image_files()
+    if _SKU_RE.match(str(sku or "")) and f"{sku}.svg" in files:
+        filename = f"{sku}.svg"
+    else:
+        filename = f"fallback-{product_image_kind(dosage_form)}.svg"
+        if filename not in files:
+            filename = "fallback-pack.svg"
+    return {"image_url": f"/static/products/{filename}",
+            "image_alt": f"Pack illustration of {name}",
+            "image_kind": "illustration"}
+
+
+def product_image(sku: str, dosage_form: str, name: str) -> tuple[str, str]:
+    """(image_url, image_alt) -- see product_image_info for the kind."""
+    info = product_image_info(sku, dosage_form, name)
+    return info["image_url"], info["image_alt"]
+
+
 def serialize_product(row) -> dict:
     composition = json.loads(row["composition_json"] or "[]")
     blocked = bool(row["blocked"])
     rx = bool(row["prescription_required"])
+    image = product_image_info(row["sku"], row["dosage_form"], row["name"],
+                               blocked=blocked)
     return {
         "id": row["id"], "sku": row["sku"], "name": row["name"],
         "description": row["description"], "brand": row["brand"],
@@ -92,6 +234,9 @@ def serialize_product(row) -> dict:
         "blocked_reason": row["blocked_reason"], "source_note": row["source_note"],
         "orderable": not blocked,
         "prescription_label": "Prescription required" if rx else "No prescription needed",
+        # image_kind: "real_photo" (our own shop photo) or "illustration";
+        # the UI shows the "Pack illustration" caption only for the latter.
+        **image,
     }
 
 
