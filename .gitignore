@@ -1,22 +1,15 @@
 # Secrets / local settings
 .env
-.env.*
-!.env.example
 firebase-service-account.json
 
 # Local SQLite database
 *.db
 *.db-wal
 *.db-shm
-*.sqlite
-*.sqlite3
 
 # Python bytecode / caches
 __pycache__/
 *.pyc
-.pytest_cache/
-.coverage
-htmlcov/
 
 # Virtual environments
 .venv/
@@ -28,12 +21,5 @@ private_uploads/
 # Archives
 *.zip
 
-# OS / editor files
+# macOS folder files
 .DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Logs / backups
-*.log
-*.bak
